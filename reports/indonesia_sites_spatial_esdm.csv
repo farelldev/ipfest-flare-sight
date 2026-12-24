@@ -1,0 +1,391 @@
+flare_id,lat,lon,upstream_class,basin,in_esdm_wk,wk_name,wk_operator,wk_status,dist_to_wk_km,dist_to_gas_pipe_km,nearest_pipe_layer,within_5km_gas_pipe
+m_34a,-3.3716,104.0418,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.39,esdm_infrastruktur_pipa_gas,True
+m_34b,-3.3719,104.0363,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.25,esdm_infrastruktur_pipa_gas,True
+m_35,-0.3399,117.4236,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,13.07,esdm_infrastruktur_pipa_gas,False
+m_37,-5.9148,107.7314,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,38.88,esdm_pipa_transmisi_gas,False
+s_2321,-1.683,103.6997,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,2.65,esdm_infrastruktur_pipa_gas,True
+s_2323,-3.008,104.8336,gas,Sumatra,False,AMANAH,PT MEDCO ENERGI AMANAH,EXPLORATION,21.21,0.1,esdm_pipa_transmisi_gas,True
+s_2324,-1.7765,103.5033,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,3.02,esdm_infrastruktur_pipa_gas,True
+s_2325,-3.4653,104.0641,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,5.33,esdm_infrastruktur_pipa_gas,False
+s_2327,-2.9447,104.0093,oil,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,16.54,esdm_infrastruktur_pipa_gas,False
+s_2328,-1.7308,103.6587,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,6.54,esdm_infrastruktur_pipa_gas,False
+s_2329,-2.5186,103.3879,gas,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,53.82,esdm_pipa_transmisi_gas,False
+s_2331,-3.5584,104.3557,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,12.74,esdm_pipa_transmisi_gas,False
+s_2332,-1.2221,103.4825,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,8.21,esdm_infrastruktur_pipa_gas,False
+s_2333,-2.299,102.7716,oil,Sumatra,True,MERUAP,PERTAMINA EP,PRODUCTION,0.0,101.88,esdm_infrastruktur_pipa_gas,False
+s_2334,-1.1399,103.4794,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,7.1,esdm_infrastruktur_pipa_gas,False
+s_2335,-3.851,104.2347,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,5.78,esdm_infrastruktur_pipa_gas,False
+s_2336,-3.19,103.6676,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,26.88,esdm_infrastruktur_pipa_gas,False
+s_2337,-3.811,104.164,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.27,esdm_pipa_transmisi_gas,True
+s_2338,-1.1668,103.4327,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,2.97,esdm_pipa_transmisi_gas,True
+s_2339,-1.1404,103.4619,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,5.4,esdm_infrastruktur_pipa_gas,False
+s_2340,-3.53,104.3117,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,9.96,esdm_pipa_transmisi_gas,False
+s_2341,-1.1734,103.3579,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,0.04,esdm_infrastruktur_pipa_gas,True
+s_2342,-3.3714,104.2854,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.11,esdm_pipa_transmisi_gas,True
+s_2343,-2.7161,104.1285,gas,Sumatra,True,KLUANG SIARAK AREA-1,PERTAMINA EP,PRODUCTION,0.0,6.73,esdm_infrastruktur_pipa_gas,False
+s_2344,-1.7274,103.6505,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,5.79,esdm_pipa_distribusi_gas,False
+s_2345,-3.3654,104.0145,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,1.1,esdm_pipa_transmisi_gas,True
+s_2346,-2.822,104.0791,oil,Sumatra,True,RIMAU,PT MEDCO E&P RIMAU,PRODUCTION,0.0,4.88,esdm_infrastruktur_pipa_gas,True
+s_2347,-1.6536,103.6031,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,1.86,esdm_pipa_distribusi_gas,True
+s_2348,-1.2698,103.1587,oil,Sumatra,True,TUNGKAL,MONTD'OR OIL TUNGKAL LIMITED,PRODUCTION,0.0,0.77,esdm_pipa_transmisi_gas,True
+s_2349,-3.5386,103.6516,gas,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,10.93,esdm_pipa_transmisi_gas,False
+s_2350,-1.0194,103.3724,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,3.26,esdm_pipa_transmisi_gas,True
+s_2351,-2.5906,103.2085,oil,Sumatra,True,MERANGIN II,PT SELE RAYA MERANGIN DUA.,PRODUCTION,0.0,73.36,esdm_pipa_transmisi_gas,False
+s_2352,-1.0505,103.253,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,9.17,esdm_infrastruktur_pipa_gas,False
+s_2353,-2.8459,104.0978,oil,Sumatra,True,RIMAU,PT MEDCO E&P RIMAU,PRODUCTION,0.0,4.37,esdm_infrastruktur_pipa_gas,True
+s_2354,-3.4403,103.4819,gas,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,0.25,esdm_infrastruktur_pipa_gas,True
+s_2355,-1.1273,103.4683,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,5.47,esdm_infrastruktur_pipa_gas,False
+s_2356,-1.5633,103.6965,mixed-unknown,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,6.62,esdm_pipa_transmisi_gas,False
+s_2357,-3.2801,103.9973,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,10.7,esdm_infrastruktur_pipa_gas,False
+s_2358,-3.1008,104.7036,oil,Sumatra,False,AMANAH,PT MEDCO ENERGI AMANAH,EXPLORATION,10.2,0.08,esdm_infrastruktur_pipa_gas,True
+s_2359,-2.8876,103.9213,oil,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,21.76,esdm_infrastruktur_pipa_gas,False
+s_2360,-1.152,103.4769,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,7.5,esdm_infrastruktur_pipa_gas,False
+s_2361,-1.8015,103.325,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,22.49,esdm_infrastruktur_pipa_gas,False
+s_2362,-1.8816,103.2582,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,32.65,esdm_infrastruktur_pipa_gas,False
+s_2363,-2.2956,102.8954,oil,Sumatra,True,MERANGIN II,PT SELE RAYA MERANGIN DUA.,PRODUCTION,0.0,89.72,esdm_infrastruktur_pipa_gas,False
+s_2364,-3.3825,104.0437,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.19,esdm_infrastruktur_pipa_gas,True
+s_2365,-1.725,103.6642,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,5.76,esdm_infrastruktur_pipa_gas,False
+s_2366,-1.1751,103.491,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,9.41,esdm_infrastruktur_pipa_gas,False
+s_2367,-2.9969,104.8444,gas,Sumatra,False,AMANAH,PT MEDCO ENERGI AMANAH,EXPLORATION,22.73,0.6,esdm_pipa_transmisi_gas,True
+s_2368,-3.4387,103.6971,gas,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,0.06,esdm_infrastruktur_pipa_gas,True
+s_2369,-3.5652,104.3509,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,11.85,esdm_pipa_transmisi_gas,False
+s_2370,-3.4062,104.1204,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.12,esdm_infrastruktur_pipa_gas,True
+s_2371,-3.4571,104.0679,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,5.04,esdm_infrastruktur_pipa_gas,False
+s_2372,-3.3605,104.0062,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,1.89,esdm_infrastruktur_pipa_gas,True
+s_2373,-3.4636,104.0527,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,4.38,esdm_infrastruktur_pipa_gas,True
+s_2374,-3.2644,104.0399,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,12.09,esdm_infrastruktur_pipa_gas,False
+s_2375,-3.5225,104.4848,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,25.61,esdm_pipa_transmisi_gas,False
+s_2376,-3.694,104.2606,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,6.94,esdm_pipa_transmisi_gas,False
+s_2377,-2.6486,104.0958,oil,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,0.53,esdm_infrastruktur_pipa_gas,True
+s_2378,-2.2879,103.9376,gas,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,0.13,esdm_infrastruktur_pipa_gas,True
+s_2379,-1.0395,103.2767,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,11.01,esdm_pipa_distribusi_gas,False
+s_2380,-2.5373,103.3831,gas,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,55.71,esdm_infrastruktur_pipa_gas,False
+s_2381,-3.8996,103.9959,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,19.51,esdm_infrastruktur_pipa_gas,False
+s_2382,-3.3162,104.1213,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,8.19,esdm_infrastruktur_pipa_gas,False
+s_2383,-2.1231,103.635,oil,Sumatra,True,PALMERAH,TATELY NV.,PRODUCTION,0.0,5.4,esdm_infrastruktur_pipa_gas,False
+s_2384,-3.2302,103.9477,oil,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,17.68,esdm_infrastruktur_pipa_gas,False
+s_2385,-1.2168,103.4815,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,8.13,esdm_infrastruktur_pipa_gas,False
+s_2386,-2.1011,103.7996,gas,Sumatra,True,JAMBI MERANG,PT PERTAMINA HULU ENERGI JAMBI MERANG,PRODUCTION,0.0,10.74,esdm_infrastruktur_pipa_gas,False
+s_2387,-1.2031,103.382,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,1.97,esdm_pipa_distribusi_gas,True
+s_2388,-1.0041,103.3646,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,4.08,esdm_infrastruktur_pipa_gas,True
+s_2389,-3.2676,103.4808,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,18.35,esdm_infrastruktur_pipa_gas,False
+s_2390,-3.6535,103.6675,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,21.92,esdm_pipa_transmisi_gas,False
+s_2391,-2.6469,104.1329,oil,Sumatra,True,RAMBA,PERTAMINA EP,PRODUCTION,0.0,3.62,esdm_infrastruktur_pipa_gas,True
+s_2392,-3.2162,104.172,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,9.88,esdm_infrastruktur_pipa_gas,False
+s_2393,-3.2249,103.1631,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,42.74,esdm_infrastruktur_pipa_gas,False
+s_2394,-1.0848,103.4083,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,0.24,esdm_infrastruktur_pipa_gas,True
+s_2395,-1.0234,103.3615,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,4.49,esdm_pipa_transmisi_gas,True
+s_2396,-3.3331,104.3603,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.52,esdm_pipa_transmisi_gas,True
+s_2397,-2.8444,104.0681,oil,Sumatra,True,RIMAU,PT MEDCO E&P RIMAU,PRODUCTION,0.0,7.54,esdm_infrastruktur_pipa_gas,False
+s_2398,-1.1894,103.3717,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,1.14,esdm_infrastruktur_pipa_gas,True
+s_2399,-3.549,104.325,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,11.0,esdm_pipa_transmisi_gas,False
+s_2400,-3.4017,104.0966,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.85,esdm_infrastruktur_pipa_gas,True
+s_2401,-3.5737,103.44,gas,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,15.69,esdm_infrastruktur_pipa_gas,False
+s_2402,-1.0723,103.2956,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,8.93,esdm_infrastruktur_pipa_gas,False
+s_2403,-1.2147,103.4186,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,1.15,esdm_infrastruktur_pipa_gas,True
+s_2404,-3.5353,104.3028,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,8.88,esdm_pipa_transmisi_gas,False
+s_2405,-3.2614,103.371,oil,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,23.25,esdm_infrastruktur_pipa_gas,False
+s_2406,-3.4341,104.2147,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.03,esdm_infrastruktur_pipa_gas,True
+s_2407,-3.742,104.2393,mixed-unknown,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,7.93,esdm_pipa_transmisi_gas,False
+s_2408,-1.3577,103.4007,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,6.09,esdm_pipa_transmisi_gas,False
+s_2409,-1.0622,103.243,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,7.79,esdm_infrastruktur_pipa_gas,False
+s_2410,-2.3666,102.5969,mixed-unknown,Sumatra,True,TAPAH,PT GHJ TAPAH INDONESIA,PRODUCTION,0.0,122.55,esdm_pipa_transmisi_gas,False
+s_2411,-3.8153,104.34,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,15.14,esdm_infrastruktur_pipa_gas,False
+s_2412,-3.4128,104.1472,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.17,esdm_pipa_transmisi_gas,True
+s_2413,-3.6332,103.7099,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,17.23,esdm_pipa_transmisi_gas,False
+s_2414,-1.1679,103.339,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,0.01,esdm_pipa_distribusi_gas,True
+s_2416,-2.0697,104.0701,gas,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,28.21,esdm_pipa_transmisi_gas,False
+s_2417,-3.4436,103.261,oil,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,24.73,esdm_infrastruktur_pipa_gas,False
+s_2418,-1.1538,103.4622,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,6.26,esdm_pipa_transmisi_gas,False
+s_2419,-1.1891,103.7176,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,34.05,esdm_infrastruktur_pipa_gas,False
+s_2420,-1.115,103.419,gas,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,0.14,esdm_infrastruktur_pipa_gas,True
+s_2421,-3.5041,103.3423,oil,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,17.28,esdm_infrastruktur_pipa_gas,False
+s_2422,-1.6864,103.6943,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,2.3,esdm_infrastruktur_pipa_gas,True
+s_2423,-3.2391,103.216,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,37.03,esdm_infrastruktur_pipa_gas,False
+s_2424,-2.3006,102.7649,oil,Sumatra,True,MERUAP,PERTAMINA EP,PRODUCTION,0.0,102.62,esdm_pipa_transmisi_gas,False
+s_2425,-0.919,104.0686,mixed-unknown,Sumatra,True,JABUNG TENGAH,PT CIPTA NIAGA GEMILANG,EXPLORATION,0.0,57.16,esdm_pipa_transmisi_gas,False
+s_2426,-3.4611,104.2618,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,5.49,esdm_pipa_transmisi_gas,False
+s_2427,-3.4138,104.0357,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.57,esdm_infrastruktur_pipa_gas,True
+s_2428,-3.1334,103.084,oil,Sumatra,True,PANDAN,PT TROPIK  ENERGI PANDAN.,PRODUCTION,0.0,55.78,esdm_infrastruktur_pipa_gas,False
+s_2429,-2.6899,104.0241,gas,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,3.87,esdm_infrastruktur_pipa_gas,True
+s_2430,-3.1665,103.1013,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,52.06,esdm_infrastruktur_pipa_gas,False
+s_2431,-3.8636,104.236,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,4.65,esdm_infrastruktur_pipa_gas,True
+s_2433,-3.3285,104.1128,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,6.54,esdm_infrastruktur_pipa_gas,False
+s_2434,-2.812,104.0601,oil,Sumatra,True,RIMAU,PT MEDCO E&P RIMAU,PRODUCTION,0.0,4.76,esdm_infrastruktur_pipa_gas,True
+s_2435,-0.9873,103.3326,oil,Sumatra,True,LEMANG,JADESTONE ENERGY (LEMANG) PTE LTD,PRODUCTION,0.0,7.56,esdm_infrastruktur_pipa_gas,False
+s_2436,-3.6349,104.2673,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.37,esdm_pipa_transmisi_gas,True
+s_2437,-3.002,104.8295,gas,Sumatra,False,AMANAH,PT MEDCO ENERGI AMANAH,EXPLORATION,21.74,0.86,esdm_pipa_transmisi_gas,True
+s_2438,-1.9095,103.1764,mixed-unknown,Sumatra,True,SOUTH BETUNG,TECHWIN ENERGY SOUTH BETUNG LIMITED,DEVELOPMENT,0.0,42.25,esdm_infrastruktur_pipa_gas,False
+s_2439,-3.2646,104.3214,oil,Sumatra,True,BELIDA,PT SELE RAYA BELIDA.,PRODUCTION,0.0,7.54,esdm_infrastruktur_pipa_gas,False
+s_2440,-2.0365,103.8791,gas,Sumatra,True,JAMBI MERANG,PT PERTAMINA HULU ENERGI JAMBI MERANG,PRODUCTION,0.0,19.54,esdm_pipa_transmisi_gas,False
+s_2441,-1.0418,103.2993,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,11.46,esdm_pipa_transmisi_gas,False
+s_2442,-3.4063,103.8822,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.09,esdm_pipa_transmisi_gas,True
+s_2443,-3.3442,104.3061,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,2.13,esdm_pipa_transmisi_gas,True
+s_2444,-3.3826,104.0654,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.82,esdm_infrastruktur_pipa_gas,True
+s_2445,-3.4526,104.2478,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,3.79,esdm_pipa_transmisi_gas,True
+s_2446a,-3.3066,104.3202,oil,Sumatra,True,BELIDA,PT SELE RAYA BELIDA.,PRODUCTION,0.0,4.32,esdm_pipa_transmisi_gas,True
+s_2446b,-3.3151,104.3255,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,3.21,esdm_pipa_transmisi_gas,True
+s_2447,-2.9431,103.9992,oil,Sumatra,True,SOUTH SUMATERA,PT MEDCO E&P INDONESIA,PRODUCTION,0.0,17.39,esdm_infrastruktur_pipa_gas,False
+s_2448,-1.0613,103.2848,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,9.21,esdm_infrastruktur_pipa_gas,False
+s_2449,-3.4907,104.0949,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,9.07,esdm_pipa_transmisi_gas,False
+s_2451,-3.3459,103.9778,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,4.85,esdm_infrastruktur_pipa_gas,True
+s_2452,-3.8815,104.098,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,7.99,esdm_infrastruktur_pipa_gas,False
+s_2453,-1.6757,103.6799,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,0.31,esdm_infrastruktur_pipa_gas,True
+s_2454,-3.2857,103.4857,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,16.31,esdm_infrastruktur_pipa_gas,False
+s_2455,-3.6471,103.6755,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,20.8,esdm_pipa_transmisi_gas,False
+s_2456,-1.7848,103.5058,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,3.1,esdm_infrastruktur_pipa_gas,True
+s_2457,-1.0354,103.2573,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,10.9,esdm_infrastruktur_pipa_gas,False
+s_2460,-1.5723,103.6884,mixed-unknown,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,5.32,esdm_pipa_transmisi_gas,False
+s_2461,-1.4803,103.5094,oil,Sumatra,True,JAMBI-PT. PERTAMINA,PERTAMINA EP,PRODUCTION,0.0,13.36,esdm_pipa_transmisi_gas,False
+s_2462,-2.6197,104.1445,oil,Sumatra,True,RAMBA,PERTAMINA EP,PRODUCTION,0.0,2.97,esdm_infrastruktur_pipa_gas,True
+s_2463,-3.1682,103.7727,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,27.32,esdm_pipa_transmisi_gas,False
+s_2464,-1.606,102.8641,gas,Sumatra,True,"SOUTH JAMBI ""B""","JINDI SOUTH JAMBI B CO, LIMITED.",PRODUCTION,0.0,48.94,esdm_infrastruktur_pipa_gas,False
+s_2465,-1.5839,102.8709,gas,Sumatra,True,"SOUTH JAMBI ""B""","JINDI SOUTH JAMBI B CO, LIMITED.",PRODUCTION,0.0,46.53,esdm_infrastruktur_pipa_gas,False
+s_2466,-3.4767,104.054,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,5.69,esdm_infrastruktur_pipa_gas,False
+s_2467,-2.5258,103.9613,mixed-unknown,Sumatra,True,SAKAKEMANG,TALISMAN SAKAKEMANG B.V.,DEVELOPMENT,0.0,6.64,esdm_infrastruktur_pipa_gas,False
+s_2468,-2.6603,104.1544,oil,Sumatra,True,RAMBA,PERTAMINA EP,PRODUCTION,0.0,4.78,esdm_infrastruktur_pipa_gas,True
+s_2469,-3.4306,103.9185,gas,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,2.9,esdm_infrastruktur_pipa_gas,True
+s_2473,-3.3367,104.1356,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,7.44,esdm_infrastruktur_pipa_gas,False
+s_2474,-3.5799,104.3626,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,12.04,esdm_pipa_transmisi_gas,False
+s_2475,-2.6935,103.5024,mixed-unknown,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,55.97,esdm_infrastruktur_pipa_gas,False
+s_2476,-1.0391,103.3851,oil,Sumatra,True,JABUNG,PETROCHINA INTERNATIONAL JABUNG LTD.,PRODUCTION,0.0,1.91,esdm_pipa_transmisi_gas,True
+s_2477,-2.3007,102.7429,oil,Sumatra,True,MERUAP,PERTAMINA EP,PRODUCTION,0.0,104.78,esdm_pipa_transmisi_gas,False
+s_2479,-2.5618,103.3943,gas,Sumatra,True,CORRIDOR,MEDCO E&P GRISSIK LTD,PRODUCTION,0.0,56.92,esdm_infrastruktur_pipa_gas,False
+s_2481,-3.4255,104.1808,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,0.12,esdm_pipa_transmisi_gas,True
+s_2483,-2.2233,103.7986,gas,Sumatra,True,SAKAKEMANG,TALISMAN SAKAKEMANG B.V.,DEVELOPMENT,0.0,1.32,esdm_pipa_transmisi_gas,True
+s_2496,-6.0465,107.5249,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,22.66,esdm_pipa_transmisi_gas,False
+s_2500,-0.9671,117.1394,mixed-unknown,East_Kalimantan,True,PERI MAHAKAM,ENI PERI MAHAKAM LIMITED,EXPLORATION,0.0,1.51,esdm_infrastruktur_pipa_gas,True
+s_2502,-6.2893,107.8679,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,1.92,esdm_pipa_transmisi_gas,True
+s_2503,-7.1258,112.6184,gas,Other_Indonesia,True,TUBAN,PT PERTAMINA HULU ENERGI TUBAN EAST JAVA,PRODUCTION,0.0,0.21,esdm_infrastruktur_pipa_gas,True
+s_2504,-7.1084,112.6142,gas,Other_Indonesia,True,TUBAN,PT PERTAMINA HULU ENERGI TUBAN EAST JAVA,PRODUCTION,0.0,0.49,esdm_pipa_distribusi_gas,True
+s_2506,-6.1032,107.0433,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.48,esdm_pipa_distribusi_gas,True
+s_2507,-0.4647,117.5875,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,21.67,esdm_infrastruktur_pipa_gas,False
+s_2508,-0.4677,117.3149,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,0.26,esdm_infrastruktur_pipa_gas,True
+s_2509,-0.4537,117.3962,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,0.35,esdm_infrastruktur_pipa_gas,True
+s_2510,-7.1069,111.969,oil,Other_Indonesia,True,TUBAN,PT PERTAMINA HULU ENERGI TUBAN EAST JAVA,PRODUCTION,0.0,8.61,esdm_infrastruktur_pipa_gas,False
+s_2511,-0.9636,117.1488,mixed-unknown,East_Kalimantan,True,PERI MAHAKAM,ENI PERI MAHAKAM LIMITED,EXPLORATION,0.0,2.01,esdm_infrastruktur_pipa_gas,True
+s_2515,-7.1137,112.6215,gas,Other_Indonesia,True,TUBAN,PT PERTAMINA HULU ENERGI TUBAN EAST JAVA,PRODUCTION,0.0,0.22,esdm_pipa_distribusi_gas,True
+s_2516,-6.6509,112.8238,oil,Other_Indonesia,True,WEST MADURA OFFSHORE,PT PERTAMINA HULU ENERGI WEST MADURA OFFSHORE,PRODUCTION,0.0,53.47,esdm_pipa_distribusi_gas,False
+s_2518,-6.5,108.4327,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.11,esdm_pipa_transmisi_gas,True
+s_2519,-5.9159,107.2884,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,32.35,esdm_pipa_distribusi_gas,False
+s_2521,-6.1346,107.0284,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.3,esdm_infrastruktur_pipa_gas,True
+s_2522,-0.69,117.4981,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,28.59,esdm_infrastruktur_pipa_gas,False
+s_2523,-6.8211,112.5702,oil,Other_Indonesia,True,PANGKAH,SAKA INDONESIA PANGKAH LIMITED.,PRODUCTION,0.0,27.85,esdm_pipa_distribusi_gas,False
+s_2525,-6.2735,107.3442,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,6.16,esdm_infrastruktur_pipa_gas,False
+s_2526,-7.2519,114.9172,gas,Other_Indonesia,True,KANGEAN,KANGEAN ENERGI INDONESIA,PRODUCTION,0.0,10.85,esdm_infrastruktur_pipa_gas,False
+s_2530,-6.3788,108.1107,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,1.43,esdm_pipa_transmisi_gas,True
+s_2531,-6.3812,108.154,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,2.84,esdm_pipa_transmisi_gas,True
+s_2532,-6.5696,108.3165,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.08,esdm_pipa_distribusi_gas,True
+s_2535,-6.6585,112.9183,oil,Other_Indonesia,True,POLENG,PERTAMINA EP,PRODUCTION,0.0,58.13,esdm_pipa_distribusi_gas,False
+s_2536,-6.0819,107.0441,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.13,esdm_pipa_distribusi_gas,True
+s_2538,-6.4426,108.284,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,3.05,esdm_pipa_transmisi_gas,True
+s_2539,-6.6873,108.3279,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,1.42,esdm_infrastruktur_pipa_gas,True
+s_2541,-0.5004,117.4223,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,6.07,esdm_infrastruktur_pipa_gas,False
+s_2542,-7.0278,111.4924,oil,Other_Indonesia,True,ALAS DARA KEMUNING,PT PERTAMINA EP CEPU ADK,PRODUCTION,0.0,17.7,esdm_infrastruktur_pipa_gas,False
+s_2543,-5.7865,107.0529,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,24.28,esdm_infrastruktur_pipa_gas,False
+s_2544,-6.5346,107.7458,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,5.69,esdm_infrastruktur_pipa_gas,False
+s_2545,-0.4842,117.3158,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,0.84,esdm_infrastruktur_pipa_gas,True
+s_2546,-0.2412,117.3285,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,20.2,esdm_infrastruktur_pipa_gas,False
+s_2548,-0.4514,117.3153,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,0.35,esdm_infrastruktur_pipa_gas,True
+s_2549,-7.0602,111.4311,oil,Other_Indonesia,True,JAWA BAGIAN TIMUR AREA-3,PERTAMINA EP,PRODUCTION,0.0,14.98,esdm_infrastruktur_pipa_gas,False
+s_2551,-6.2955,107.9587,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,3.24,esdm_pipa_transmisi_gas,True
+s_2554,-1.4315,116.9132,oil,East_Kalimantan,True,EAST KALIMANTAN & ATTAKA,PT PERTAMINA HULU KALIMANTAN TIMUR (PHKT),PRODUCTION,0.0,55.09,esdm_infrastruktur_pipa_gas,False
+s_2559,-0.4416,117.4196,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,3.25,esdm_infrastruktur_pipa_gas,True
+s_2560,-0.9978,117.4973,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,39.58,esdm_infrastruktur_pipa_gas,False
+s_2562,-1.3324,116.6887,oil,East_Kalimantan,True,WAILAWI,PERUSDA BENUO TAKA,PRODUCTION,0.0,62.83,esdm_infrastruktur_pipa_gas,False
+s_2563,-6.0422,107.5189,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,23.33,esdm_pipa_transmisi_gas,False
+s_2564,-5.4793,106.3904,oil,Sumatra,True,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,0.0,28.32,esdm_infrastruktur_pipa_gas,False
+s_2565,-0.9412,117.077,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,8.33,esdm_infrastruktur_pipa_gas,False
+s_2566,-0.8558,117.1856,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,14.61,esdm_infrastruktur_pipa_gas,False
+s_2567,-0.1413,117.3674,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,8.45,esdm_infrastruktur_pipa_gas,False
+s_2569,-0.7775,117.2117,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,23.75,esdm_infrastruktur_pipa_gas,False
+s_2570,-5.9206,106.0031,gas,Sumatra,False,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,30.87,4.09,esdm_pipa_distribusi_gas,True
+s_2571a,-6.0954,107.0247,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.64,esdm_infrastruktur_pipa_gas,True
+s_2571b,-6.104,107.0211,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.73,esdm_infrastruktur_pipa_gas,True
+s_2572,-0.0854,117.4386,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,0.24,esdm_infrastruktur_pipa_gas,True
+s_2573,-6.2801,107.3554,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,6.19,esdm_infrastruktur_pipa_gas,False
+s_2577,-6.2841,107.8845,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,2.67,esdm_pipa_transmisi_gas,True
+s_2578,-0.3109,117.2968,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,13.47,esdm_infrastruktur_pipa_gas,False
+s_2579,-7.1678,112.6675,gas,Other_Indonesia,False,TUBAN,PT PERTAMINA HULU ENERGI TUBAN EAST JAVA,PRODUCTION,0.09,0.55,esdm_pipa_distribusi_gas,True
+s_2580,-5.8942,107.4948,oil,Other_Indonesia,True,LAPISAN PARIGI,PERTAMINA EP,PRODUCTION,0.0,39.74,esdm_pipa_transmisi_gas,False
+s_2581,-6.5628,107.8553,mixed-unknown,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,18.16,esdm_infrastruktur_pipa_gas,False
+s_2583,-0.9161,117.1805,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,8.31,esdm_infrastruktur_pipa_gas,False
+s_2584,-6.6158,113.3043,oil,Other_Indonesia,True,KETAPANG,PC KETAPANG II LTD.,PRODUCTION,0.0,92.29,esdm_infrastruktur_pipa_gas,False
+s_2585,-0.5518,117.4072,oil,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,10.93,esdm_infrastruktur_pipa_gas,False
+s_2586,-6.4095,108.1268,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,1.09,esdm_pipa_transmisi_gas,True
+s_2587,-5.9099,107.9278,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,44.33,esdm_pipa_transmisi_gas,False
+s_2588,-5.4519,106.2564,oil,Sumatra,True,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,0.0,19.44,esdm_infrastruktur_pipa_gas,False
+s_2589,-6.548,108.0946,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,16.7,esdm_pipa_transmisi_gas,False
+s_2590,-0.9121,117.1136,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,8.2,esdm_infrastruktur_pipa_gas,False
+s_2592,-5.2078,106.2102,oil,Sumatra,True,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,0.0,33.96,esdm_infrastruktur_pipa_gas,False
+s_2593,-6.3011,108.6333,oil,Other_Indonesia,True,X-RAY,PERTAMINA EP,PRODUCTION,0.0,25.05,esdm_pipa_transmisi_gas,False
+s_2594,-5.9799,105.9933,gas,Sumatra,False,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,37.1,0.49,esdm_pipa_distribusi_gas,True
+s_2596,-0.5377,117.4083,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,9.41,esdm_infrastruktur_pipa_gas,False
+s_2597,-6.47,108.322,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,6.37,esdm_pipa_transmisi_gas,False
+s_2600,-6.0365,107.3935,mixed-unknown,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,30.01,esdm_infrastruktur_pipa_gas,False
+s_2603,-6.0949,108.1407,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,27.86,esdm_pipa_distribusi_gas,False
+s_2606,-7.2681,111.6508,gas,Other_Indonesia,True,JAWA BAGIAN TIMUR AREA-3,PERTAMINA EP,PRODUCTION,0.0,10.5,esdm_infrastruktur_pipa_gas,False
+s_2608,-7.1837,111.6912,oil,Other_Indonesia,True,CEPU BLOCK,MOBIL CEPU LIMITED,PRODUCTION,0.0,2.49,esdm_infrastruktur_pipa_gas,True
+s_2610,-7.034,111.7465,oil,Other_Indonesia,True,JAWA BAGIAN TIMUR AREA-3,PERTAMINA EP,PRODUCTION,0.0,10.59,esdm_infrastruktur_pipa_gas,False
+s_2611,-7.3704,113.2762,gas,Other_Indonesia,True,MADURA STRAIT,HUSKY-CNOOC MADURA LTD.,PRODUCTION,0.0,21.6,esdm_infrastruktur_pipa_gas,False
+s_2612,-5.3724,106.5668,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,44.71,esdm_infrastruktur_pipa_gas,False
+s_2613,-6.3153,107.9528,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,1.01,esdm_infrastruktur_pipa_gas,True
+s_2614,-6.1014,107.8332,oil,Other_Indonesia,True,OFFSHORE NORTH WEST JAVA,PERTAMINA HULU ENERGI ONWJ LTD.,PRODUCTION,0.0,22.72,esdm_pipa_transmisi_gas,False
+s_2616,-4.6671,106.6316,oil,Other_Indonesia,True,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,0.0,108.86,esdm_infrastruktur_pipa_gas,False
+s_2617,-2.1395,115.4162,oil,East_Kalimantan,True,TANJUNG AREA-1,PERTAMINA EP,PRODUCTION,0.0,230.01,esdm_infrastruktur_pipa_gas,False
+s_2618,-6.1224,107.0277,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.81,esdm_infrastruktur_pipa_gas,True
+s_2619,-6.3071,107.9272,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.95,esdm_pipa_transmisi_gas,True
+s_2620,-6.3198,113.0055,oil,Other_Indonesia,True,BAWEAN,PT PRIMA ENERGI BAWEAN,PRODUCTION,0.0,95.21,esdm_pipa_distribusi_gas,False
+s_2621,-1.2905,114.76,mixed-unknown,Other_Indonesia,False,BANGKANAI,MEDCO ENERGI BANGKANAI LTD.,PRODUCTION,39.5,266.67,esdm_infrastruktur_pipa_gas,False
+s_2622,-7.2918,113.3623,oil,Other_Indonesia,True,SAMPANG,"MEDCO ENERGI SAMPANG PTY, LTD.",PRODUCTION,0.0,31.79,esdm_infrastruktur_pipa_gas,False
+s_2623,-7.2037,111.4675,gas,Other_Indonesia,True,JAWA BAGIAN TIMUR AREA-3,PERTAMINA EP,PRODUCTION,0.0,0.56,esdm_infrastruktur_pipa_gas,True
+s_2624,-6.0749,107.0973,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,5.7,esdm_pipa_distribusi_gas,False
+s_2625,-5.4413,106.3315,oil,Sumatra,True,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,0.0,26.36,esdm_infrastruktur_pipa_gas,False
+s_2627,-6.2845,107.8639,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,2.46,esdm_pipa_transmisi_gas,True
+s_2630,-5.185,106.3829,oil,Sumatra,True,SOUTHEAST SUMATRA,PT PERTAMINA HULU ENERGI OSES (OSES),PRODUCTION,0.0,49.75,esdm_infrastruktur_pipa_gas,False
+s_2634,-6.4073,108.1798,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.11,esdm_pipa_transmisi_gas,True
+s_2636a,-0.8463,117.2676,oil,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,20.38,esdm_infrastruktur_pipa_gas,False
+s_2636b,-0.8434,117.263,oil,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,20.27,esdm_infrastruktur_pipa_gas,False
+s_2640,-2.3292,115.3478,mixed-unknown,East_Kalimantan,True,TANJUNG AREA-1,PERTAMINA EP,PRODUCTION,0.0,248.31,esdm_infrastruktur_pipa_gas,False
+s_2642,-6.3185,107.9403,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.17,esdm_infrastruktur_pipa_gas,True
+s_2644,-0.5827,117.3848,oil,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,13.95,esdm_infrastruktur_pipa_gas,False
+s_2645,-6.3172,108.0049,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,3.05,esdm_pipa_transmisi_gas,True
+s_2646,-6.4844,112.8599,oil,Other_Indonesia,True,WEST MADURA OFFSHORE,PT PERTAMINA HULU ENERGI WEST MADURA OFFSHORE,PRODUCTION,0.0,71.9,esdm_pipa_distribusi_gas,False
+s_2650,-6.0534,107.0658,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,3.6,esdm_pipa_distribusi_gas,True
+s_2652,-6.3348,108.0616,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.08,esdm_infrastruktur_pipa_gas,True
+s_2653,-6.2238,107.5268,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,5.75,esdm_pipa_transmisi_gas,False
+s_2654,-7.1731,111.7051,oil,Other_Indonesia,True,CEPU BLOCK,MOBIL CEPU LIMITED,PRODUCTION,0.0,2.37,esdm_infrastruktur_pipa_gas,True
+s_2663,-0.5284,117.3196,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,5.13,esdm_infrastruktur_pipa_gas,False
+s_2667,-6.4934,108.4326,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.08,esdm_infrastruktur_pipa_gas,True
+s_2668,-7.3854,113.8431,gas,Other_Indonesia,True,MADURA STRAIT,HUSKY-CNOOC MADURA LTD.,PRODUCTION,0.0,6.46,esdm_pipa_transmisi_gas,False
+s_2672,-0.3297,117.2923,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,11.73,esdm_infrastruktur_pipa_gas,False
+s_2673,-0.9598,117.1403,mixed-unknown,East_Kalimantan,True,PERI MAHAKAM,ENI PERI MAHAKAM LIMITED,EXPLORATION,0.0,2.3,esdm_infrastruktur_pipa_gas,True
+s_2675,-0.462,117.5809,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,20.92,esdm_infrastruktur_pipa_gas,False
+s_2677,-6.5698,108.1805,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,15.05,esdm_pipa_distribusi_gas,False
+s_2683,-1.2604,117.6509,gas,East_Kalimantan,True,MUARA BAKAU,ENI MUARA BAKAU B.V.,PRODUCTION,0.0,64.53,esdm_infrastruktur_pipa_gas,False
+s_2684,-0.744,117.5643,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,37.3,esdm_infrastruktur_pipa_gas,False
+s_2686,-0.6603,117.5815,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,30.99,esdm_infrastruktur_pipa_gas,False
+s_2688,-0.619,117.3699,mixed-unknown,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,16.51,esdm_infrastruktur_pipa_gas,False
+s_2691,-7.1495,112.6096,gas,Other_Indonesia,True,TUBAN,PT PERTAMINA HULU ENERGI TUBAN EAST JAVA,PRODUCTION,0.0,0.11,esdm_infrastruktur_pipa_gas,True
+s_2693,-2.1475,115.4124,oil,East_Kalimantan,True,TANJUNG AREA-1,PERTAMINA EP,PRODUCTION,0.0,230.85,esdm_infrastruktur_pipa_gas,False
+s_2696,-0.4455,117.6117,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,24.35,esdm_infrastruktur_pipa_gas,False
+s_2697,-6.8337,111.2721,mixed-unknown,Other_Indonesia,True,RANDUGUNTING,PT PHE RANDUGUNTING,PRODUCTION,0.0,37.54,esdm_infrastruktur_pipa_gas,False
+s_2700,-0.4412,117.6024,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,23.34,esdm_infrastruktur_pipa_gas,False
+s_2702,-0.4372,117.3215,gas,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,0.16,esdm_infrastruktur_pipa_gas,True
+s_2705,-6.3724,108.1316,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,2.92,esdm_infrastruktur_pipa_gas,True
+s_2706,-6.4727,107.5868,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,1.26,esdm_infrastruktur_pipa_gas,True
+s_2708,-0.5914,115.12,gas,East_Kalimantan,True,BANGKANAI,MEDCO ENERGI BANGKANAI LTD.,PRODUCTION,0.0,216.5,esdm_infrastruktur_pipa_gas,False
+s_2712,-0.5263,117.2934,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,4.95,esdm_infrastruktur_pipa_gas,True
+s_2714,-6.265,107.326,gas,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,6.42,esdm_infrastruktur_pipa_gas,False
+s_2715,-0.6073,117.3703,oil,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,15.37,esdm_infrastruktur_pipa_gas,False
+s_2720,-6.3147,107.9093,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.26,esdm_pipa_transmisi_gas,True
+s_2725,-6.0386,107.0993,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,7.41,esdm_pipa_distribusi_gas,False
+s_2728,-6.4778,108.4425,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,0.68,esdm_infrastruktur_pipa_gas,True
+s_2732a,-0.7888,117.5484,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,40.86,esdm_infrastruktur_pipa_gas,False
+s_2732b,-0.7853,117.5592,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,41.03,esdm_infrastruktur_pipa_gas,False
+s_2733a,-6.2538,107.903,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,6.22,esdm_pipa_transmisi_gas,False
+s_2733b,-6.263,107.8945,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,5.11,esdm_pipa_transmisi_gas,False
+s_2734,-0.6355,117.3715,mixed-unknown,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,18.25,esdm_infrastruktur_pipa_gas,False
+s_2736,-0.4783,117.5666,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,19.5,esdm_infrastruktur_pipa_gas,False
+s_2738,-0.7528,117.2033,gas,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,26.08,esdm_infrastruktur_pipa_gas,False
+s_2740,-5.9662,111.7332,gas,Other_Indonesia,True,MURIAH,PC MURIAH LTD,PRODUCTION,0.0,0.08,esdm_pipa_transmisi_gas,True
+s_2743,-1.2724,114.7408,mixed-unknown,Other_Indonesia,False,BANGKANAI,MEDCO ENERGI BANGKANAI LTD.,PRODUCTION,37.6,268.55,esdm_infrastruktur_pipa_gas,False
+s_2745,-0.5781,115.1422,gas,East_Kalimantan,True,BANGKANAI,MEDCO ENERGI BANGKANAI LTD.,PRODUCTION,0.0,213.89,esdm_infrastruktur_pipa_gas,False
+s_2747,-6.2718,107.9465,oil,Other_Indonesia,True,JAWA BAGIAN BARAT,PERTAMINA EP,PRODUCTION,0.0,5.31,esdm_pipa_transmisi_gas,False
+s_2749,-0.7417,117.536,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,35.57,esdm_infrastruktur_pipa_gas,False
+s_2755,-0.5652,117.6075,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,26.85,esdm_infrastruktur_pipa_gas,False
+s_2757,-7.3261,114.5475,gas,Other_Indonesia,True,MADURA STRAIT,HUSKY-CNOOC MADURA LTD.,PRODUCTION,0.0,12.62,esdm_infrastruktur_pipa_gas,False
+s_2767,-1.328,122.4908,gas,Other_Indonesia,True,MATINDOK BLOCK,PERTAMINA EP,PRODUCTION,0.0,575.57,esdm_infrastruktur_pipa_gas,False
+s_2773,-1.3985,131.087,oil,Other_Indonesia,True,KEPALA BURUNG,PETROGAS (BASIN) LTD,PRODUCTION,0.0,13.28,esdm_infrastruktur_pipa_gas,False
+s_2780,-1.5152,122.2665,gas,Other_Indonesia,True,MATINDOK BLOCK,PERTAMINA EP,PRODUCTION,0.0,554.96,esdm_infrastruktur_pipa_gas,False
+s_2781,-1.343,130.9805,oil,Other_Indonesia,True,AD SABAKU 3,PERTAMINA EP,PRODUCTION,0.0,0.23,esdm_pipa_distribusi_gas,True
+s_2782,-1.2824,130.8987,oil,Other_Indonesia,True,SALAWATI,PETROGAS (ISLAND) LTD,PRODUCTION,0.0,0.23,esdm_pipa_distribusi_gas,True
+s_2787,-3.1846,130.4807,oil,Other_Indonesia,True,SERAM NON BULA,CITIC SERAM ENERGY LIMITED,PRODUCTION,0.0,210.82,esdm_infrastruktur_pipa_gas,False
+s_2795,-1.5594,130.519,oil,Other_Indonesia,True,SALAWATI,PETROGAS (ISLAND) LTD,PRODUCTION,0.0,51.68,esdm_infrastruktur_pipa_gas,False
+s_2798,-1.3812,122.4811,gas,Other_Indonesia,True,SENORO-TOILI,JOB PERTAMINA-MEDCO E&P TOMORI SULAWESI,PRODUCTION,0.0,575.52,esdm_infrastruktur_pipa_gas,False
+s_2800,-0.9397,131.2947,oil,Other_Indonesia,True,KEPALA BURUNG,PETROGAS (BASIN) LTD,PRODUCTION,0.0,0.33,esdm_infrastruktur_pipa_gas,True
+s_2807,-1.8331,121.9893,oil,Other_Indonesia,True,SENORO-TOILI,JOB PERTAMINA-MEDCO E&P TOMORI SULAWESI,PRODUCTION,0.0,533.78,esdm_infrastruktur_pipa_gas,False
+s_2819,-0.913,131.2938,oil,Other_Indonesia,True,KEPALA BURUNG,PETROGAS (BASIN) LTD,PRODUCTION,0.0,2.94,esdm_infrastruktur_pipa_gas,True
+s_2823,-1.1985,130.9839,oil,Other_Indonesia,True,WEST SALAWATI,MONT D'OR SALAWATI LIMITED,PRODUCTION,0.0,13.38,esdm_pipa_distribusi_gas,False
+s_38220,-3.2425,103.8847,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,17.83,esdm_infrastruktur_pipa_gas,False
+s_38222,-3.2241,103.8777,oil,Sumatra,True,SUMBAGSEL AREA-2,PERTAMINA EP,PRODUCTION,0.0,19.95,esdm_infrastruktur_pipa_gas,False
+s_38230,-1.1135,116.7487,mixed-unknown,East_Kalimantan,False,WAIN,PT INDO SINO OIL DAN GAS,DEVELOPMENT,2.15,45.42,esdm_infrastruktur_pipa_gas,False
+s_38232,-7.5244,112.5179,gas,Other_Indonesia,True,BRANTAS,PT MINARAK BRANTAS GAS,PRODUCTION,0.0,0.43,esdm_infrastruktur_pipa_gas,True
+s_38235,-0.4958,117.2992,oil,East_Kalimantan,True,SANGA-SANGA,PT PERTAMINA HULU SANGA SANGA (PHSS),PRODUCTION,0.0,1.55,esdm_infrastruktur_pipa_gas,True
+s_38236,-7.5459,112.5097,mixed-unknown,Other_Indonesia,True,LIMAN,HUSKI LIMAN LIMITED,EXPLORATION,0.0,1.97,esdm_infrastruktur_pipa_gas,True
+s_38238,-0.7159,117.5763,gas,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,35.42,esdm_infrastruktur_pipa_gas,False
+s_38241,-7.5185,112.3764,mixed-unknown,Other_Indonesia,True,BRANTAS,PT MINARAK BRANTAS GAS,PRODUCTION,0.0,5.68,esdm_infrastruktur_pipa_gas,False
+s_38242,-0.3639,117.6336,mixed-unknown,East_Kalimantan,True,MAHAKAM,PT PERTAMINA HULU MAHAKAM,PRODUCTION,0.0,28.57,esdm_infrastruktur_pipa_gas,False
+s_38370,1.2855,101.2218,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,3.02,esdm_pipa_transmisi_gas,True
+s_38381,4.5092,105.2506,mixed-unknown,Sumatra,True,"SOUTH NATUNA SEA BLOCK ""B""","MEDCO NATUNA PTE, LTD.",PRODUCTION,0.0,393.08,esdm_infrastruktur_pipa_gas,False
+s_4470,1.3836,101.2308,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,9.09,esdm_pipa_transmisi_gas,False
+s_4484,1.3879,101.2211,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,10.17,esdm_pipa_transmisi_gas,False
+s_4486,0.6236,100.9973,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,53.61,esdm_infrastruktur_pipa_gas,False
+s_4487,1.6678,100.7629,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,65.89,esdm_pipa_distribusi_gas,False
+s_4488,1.0906,101.2738,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,3.26,esdm_infrastruktur_pipa_gas,True
+s_4492,1.326,101.2461,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,5.87,esdm_pipa_transmisi_gas,False
+s_4493,0.9021,102.1489,oil,Sumatra,True,COASTAL PLAINS AND PEKANBARU (CPP),PT BUMI SIAK PUSAKO,PRODUCTION,0.0,0.06,esdm_pipa_distribusi_gas,True
+s_4503,1.6837,100.8643,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,54.48,esdm_pipa_distribusi_gas,False
+s_4504,5.2272,97.0921,gas,Sumatra,True,BLOK B ACEH,PT PEMA GLOBAL ENERGI,PRODUCTION,0.0,1.73,esdm_infrastruktur_pipa_gas,True
+s_4507,0.7439,101.4649,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,9.63,esdm_infrastruktur_pipa_gas,False
+s_4521,0.9254,101.1549,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,20.04,esdm_infrastruktur_pipa_gas,False
+s_4523,1.0503,102.2592,oil,Sumatra,True,MALACCA STRAIT,PT IMBANG TATA ALAM,PRODUCTION,0.0,20.32,esdm_pipa_distribusi_gas,False
+s_4535,4.3413,98.1095,oil,Sumatra,True,NAD-1 BLOCK,PERTAMINA EP,PRODUCTION,0.0,2.0,esdm_infrastruktur_pipa_gas,True
+s_4537,5.2248,97.0988,gas,Sumatra,True,BLOK B ACEH,PT PEMA GLOBAL ENERGI,PRODUCTION,0.0,2.38,esdm_infrastruktur_pipa_gas,True
+s_4538,1.3088,101.1875,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,7.39,esdm_pipa_transmisi_gas,False
+s_4547,1.2837,101.084,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,16.89,esdm_pipa_transmisi_gas,False
+s_4548,5.7412,97.8367,gas,Sumatra,True,NORTH SUMATRA OFFSHORE,PT PERTAMINA HULU ENERGI NORTH SUMATRA OFFSHORE (NSO),PRODUCTION,0.0,97.71,esdm_infrastruktur_pipa_gas,False
+s_4553,1.3265,101.0721,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,19.42,esdm_pipa_transmisi_gas,False
+s_4554,1.3714,101.2226,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,9.84,esdm_pipa_transmisi_gas,False
+s_4559,0.7176,101.4532,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,12.34,esdm_infrastruktur_pipa_gas,False
+s_4562,1.2617,101.1334,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,11.21,esdm_pipa_transmisi_gas,False
+s_4568,5.0666,97.2562,gas,Sumatra,True,BLOK B ACEH,PT PEMA GLOBAL ENERGI,PRODUCTION,0.0,0.45,esdm_infrastruktur_pipa_gas,True
+s_4570,0.8107,101.3449,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,12.09,esdm_infrastruktur_pipa_gas,False
+s_4573,0.728,101.4738,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,9.84,esdm_infrastruktur_pipa_gas,False
+s_4575,0.7892,101.391,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,10.72,esdm_infrastruktur_pipa_gas,False
+s_4580,4.9384,97.611,gas,Sumatra,True,"BLOCK ""A"" ACEH",PT MEDCO E&P MALAKA,PRODUCTION,0.0,6.42,esdm_infrastruktur_pipa_gas,False
+s_4585,0.8467,101.3925,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,5.63,esdm_infrastruktur_pipa_gas,False
+s_4586,0.7775,101.429,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,9.69,esdm_infrastruktur_pipa_gas,False
+s_4587,1.0449,102.2248,oil,Sumatra,True,MALACCA STRAIT,PT IMBANG TATA ALAM,PRODUCTION,0.0,17.72,esdm_pipa_distribusi_gas,False
+s_4589,0.6824,101.1182,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,39.11,esdm_infrastruktur_pipa_gas,False
+s_4590,4.8645,97.4817,gas,Sumatra,True,BLOK B ACEH,PT PEMA GLOBAL ENERGI,PRODUCTION,0.0,0.19,esdm_pipa_transmisi_gas,True
+s_4608,4.3476,98.0991,oil,Sumatra,True,NAD-1 BLOCK,PERTAMINA EP,PRODUCTION,0.0,1.75,esdm_infrastruktur_pipa_gas,True
+s_4610,5.2245,97.0704,gas,Sumatra,True,BLOK B ACEH,PT PEMA GLOBAL ENERGI,PRODUCTION,0.0,0.82,esdm_pipa_transmisi_gas,True
+s_4614,1.5286,100.9811,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,38.85,esdm_pipa_transmisi_gas,False
+s_4626a,5.0466,97.2597,gas,Sumatra,True,BLOK B ACEH,PT PEMA GLOBAL ENERGI,PRODUCTION,0.0,0.3,esdm_infrastruktur_pipa_gas,True
+s_4626b,5.0287,97.2617,gas,Sumatra,True,BLOK B ACEH,PT PEMA GLOBAL ENERGI,PRODUCTION,0.0,0.21,esdm_infrastruktur_pipa_gas,True
+s_4627,1.3352,101.2339,oil,Sumatra,True,ROKAN,PT PERTAMINA HULU ROKAN,PRODUCTION,0.0,7.55,esdm_pipa_transmisi_gas,False
+s_4641,0.8902,102.3306,oil,Sumatra,True,SELAT PANJANG,PT SUMATRA GLOBAL ENERGI,PRODUCTION,0.0,20.16,esdm_pipa_distribusi_gas,False
+s_4657,4.3513,98.0855,oil,Sumatra,True,NAD-1 BLOCK,PERTAMINA EP,PRODUCTION,0.0,0.39,esdm_infrastruktur_pipa_gas,True
+s_4664,4.3648,98.0666,oil,Sumatra,True,NAD-1 BLOCK,PERTAMINA EP,PRODUCTION,0.0,0.53,esdm_infrastruktur_pipa_gas,True
+s_4680,0.9874,102.3077,oil,Sumatra,True,MALACCA STRAIT,PT IMBANG TATA ALAM,PRODUCTION,0.0,19.95,esdm_pipa_distribusi_gas,False
+s_4695,3.6636,98.5,oil,Sumatra,True,NAD-2 BLOCK,PERTAMINA EP,PRODUCTION,0.0,0.05,esdm_infrastruktur_pipa_gas,True
+s_4701,0.8728,102.3504,oil,Sumatra,True,SELAT PANJANG,PT SUMATRA GLOBAL ENERGI,PRODUCTION,0.0,22.55,esdm_pipa_distribusi_gas,False
+s_4729,3.263,117.6309,oil,East_Kalimantan,True,TARAKAN,PT MEDCO E&P TARAKAN,PRODUCTION,0.0,340.67,esdm_infrastruktur_pipa_gas,False
+s_4730,3.8534,117.5813,oil,East_Kalimantan,True,SEMBAKUNG,PERTAMINA EP,PRODUCTION,0.0,405.71,esdm_infrastruktur_pipa_gas,False
+s_4732,4.9948,106.0435,oil,Sumatra,True,KAKAP,STAR ENERGY (KAKAP) LTD.,PRODUCTION,0.0,477.31,esdm_infrastruktur_pipa_gas,False
+s_4747,3.4859,117.8523,oil,East_Kalimantan,True,BUNYU,PERTAMINA EP,PRODUCTION,0.0,367.22,esdm_infrastruktur_pipa_gas,False
+s_4750,0.432,117.5172,oil,East_Kalimantan,True,SANGATA,PERTAMINA EP,PRODUCTION,0.0,27.49,esdm_infrastruktur_pipa_gas,False
+s_4761,5.2339,105.5951,oil,Sumatra,True,"NATUNA SEA BLOCK ""A""",PREMIER OIL NATUNA SEA B.V.,PRODUCTION,0.0,481.59,esdm_infrastruktur_pipa_gas,False
+s_4763,3.4789,117.866,oil,East_Kalimantan,True,BUNYU,PERTAMINA EP,PRODUCTION,0.0,366.63,esdm_infrastruktur_pipa_gas,False
+s_4766,4.1449,105.1075,oil,Sumatra,True,"SOUTH NATUNA SEA BLOCK ""B""","MEDCO NATUNA PTE, LTD.",PRODUCTION,0.0,349.79,esdm_infrastruktur_pipa_gas,False
+s_4778,3.3137,117.6154,oil,East_Kalimantan,True,TARAKAN-1,PERTAMINA EP,PRODUCTION,0.0,346.19,esdm_infrastruktur_pipa_gas,False
+s_4782,4.9574,106.0957,oil,Sumatra,True,KAKAP,STAR ENERGY (KAKAP) LTD.,PRODUCTION,0.0,476.22,esdm_infrastruktur_pipa_gas,False
+s_4787,3.275,117.6329,oil,East_Kalimantan,True,TARAKAN,PT MEDCO E&P TARAKAN,PRODUCTION,0.0,342.01,esdm_infrastruktur_pipa_gas,False
+s_4788,4.165,106.2269,oil,Sumatra,True,"SOUTH NATUNA SEA BLOCK ""B""","MEDCO NATUNA PTE, LTD.",PRODUCTION,0.0,408.3,esdm_infrastruktur_pipa_gas,False
+s_4792,3.8615,117.5738,oil,East_Kalimantan,True,SEMBAKUNG,PERTAMINA EP,PRODUCTION,0.0,406.58,esdm_infrastruktur_pipa_gas,False
+s_4794,0.0844,117.9269,oil,East_Kalimantan,True,MAKASSAR STRAIT (LAPANGAN WEST SENO),ENI MAKASSAR LIMITED,PRODUCTION,0.0,50.06,esdm_infrastruktur_pipa_gas,False
+s_4797,4.9044,106.0024,oil,Sumatra,True,KAKAP,STAR ENERGY (KAKAP) LTD.,PRODUCTION,0.0,466.33,esdm_infrastruktur_pipa_gas,False
+s_4799,4.4578,106.7127,oil,Other_Indonesia,True,"SOUTH NATUNA SEA BLOCK ""B""","MEDCO NATUNA PTE, LTD.",PRODUCTION,0.0,466.27,esdm_infrastruktur_pipa_gas,False
+s_4837,4.0478,106.4622,mixed-unknown,Sumatra,True,UDANG BLOCK,PERTAMINA EP,PRODUCTION,0.0,413.43,esdm_infrastruktur_pipa_gas,False
+s_4841,3.496,117.2798,gas,East_Kalimantan,True,BANGKUDULIS,PERTAMINA EP,PRODUCTION,0.0,366.74,esdm_infrastruktur_pipa_gas,False
+s_4855,0.4661,117.5197,oil,East_Kalimantan,True,SANGATA,PERTAMINA EP,PRODUCTION,0.0,31.27,esdm_infrastruktur_pipa_gas,False
+s_4864,3.3249,117.6122,oil,East_Kalimantan,True,TARAKAN-1,PERTAMINA EP,PRODUCTION,0.0,347.41,esdm_infrastruktur_pipa_gas,False
+s_4879,0.4494,117.5188,oil,East_Kalimantan,True,SANGATA,PERTAMINA EP,PRODUCTION,0.0,29.42,esdm_infrastruktur_pipa_gas,False
+s_4880,4.411,106.6423,oil,Other_Indonesia,True,"SOUTH NATUNA SEA BLOCK ""B""","MEDCO NATUNA PTE, LTD.",PRODUCTION,0.0,457.41,esdm_infrastruktur_pipa_gas,False
+s_4883,4.3289,106.3268,oil,Sumatra,True,"SOUTH NATUNA SEA BLOCK ""B""","MEDCO NATUNA PTE, LTD.",PRODUCTION,0.0,429.52,esdm_infrastruktur_pipa_gas,False
+s_4890,0.4839,117.5052,oil,East_Kalimantan,True,SANGATA,PERTAMINA EP,PRODUCTION,0.0,33.06,esdm_infrastruktur_pipa_gas,False
+s_4892,4.0681,106.4789,mixed-unknown,Sumatra,True,UDANG BLOCK,PERTAMINA EP,PRODUCTION,0.0,416.35,esdm_infrastruktur_pipa_gas,False
+s_4894,3.5173,117.8469,oil,East_Kalimantan,True,BUNYU,PERTAMINA EP,PRODUCTION,0.0,370.61,esdm_infrastruktur_pipa_gas,False
+s_4900,5.0121,105.5908,gas,Sumatra,True,"NATUNA SEA BLOCK ""A""",PREMIER OIL NATUNA SEA B.V.,PRODUCTION,0.0,458.67,esdm_infrastruktur_pipa_gas,False
+s_4908,4.3225,106.0869,oil,Sumatra,True,"SOUTH NATUNA SEA BLOCK ""B""","MEDCO NATUNA PTE, LTD.",PRODUCTION,0.0,414.45,esdm_infrastruktur_pipa_gas,False

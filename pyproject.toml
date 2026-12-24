@@ -19,6 +19,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+spatial = [
+    "shapely>=2.0",
+    "pyproj>=3.6",
+]
 dev = [
     "pytest>=8.0",
 ]

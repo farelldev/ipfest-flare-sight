@@ -1,0 +1,497 @@
+{
+  "esdm_layer_counts": {
+    "esdm_wk_migas_konvensional.geojson": 226,
+    "esdm_infrastruktur_pipa_gas.geojson": 312,
+    "esdm_pipa_transmisi_gas.geojson": 85,
+    "esdm_pipa_distribusi_gas.geojson": 74
+  },
+  "spatial_meta": {
+    "wk_polygon_count": 226,
+    "gas_pipeline_feature_count": 470,
+    "tie_in_threshold_km": 5.0,
+    "wk_sample_fields": [
+      "objectid",
+      "namobj",
+      "oprblk",
+      "effdat",
+      "expdat",
+      "status",
+      "srs_id",
+      "fcode",
+      "remark",
+      "metadata",
+      "st_area(shape)",
+      "st_perimeter(shape)"
+    ],
+    "pipe_sample_fields": [
+      "objectid",
+      "namobj",
+      "dimmtr",
+      "srs_id",
+      "kategori",
+      "st_length(shape)",
+      "_source_layer"
+    ]
+  },
+  "reconcile_374_vs_378": {
+    "processed_le2022": 378,
+    "detected_le2022": 374,
+    "undetected_le2022_sites": [
+      "s_2446b",
+      "s_2451",
+      "s_2460",
+      "s_4908"
+    ]
+  },
+  "spatial_2022_all_idn_378": {
+    "n_sites": 378,
+    "total_mmscfd": 71.76,
+    "in_esdm_wk_count": 369,
+    "in_esdm_wk_pct": 97.6,
+    "unique_esdm_wks": 75,
+    "within_5km_pipe_all": 128,
+    "within_5km_pipe_all_pct": 33.9,
+    "median_dist_pipe_km": 9.31,
+    "ge05_n": 41,
+    "ge05_vol_mmscfd": 48.52,
+    "ge05_within_5km": 10,
+    "ge05_within_5km_vol_mmscfd": 15.61,
+    "ge05_gt_5km": 31,
+    "ge05_gt_5km_vol_mmscfd": 32.91,
+    "pers_ge05_n": 34,
+    "pers_ge05_within_5km": 7,
+    "pers_ge05_within_5km_vol": 12.08,
+    "pers_ge05_gt_5km": 27,
+    "pers_ge05_gt_5km_vol": 29.87,
+    "oil_wks_ge_2_mmscfd_count": 8,
+    "top_5_oil_wks": [
+      {
+        "wk_name": "JABUNG",
+        "n_oil_flares": 18,
+        "oil_mmscfd": 7.89
+      },
+      {
+        "wk_name": "SUMBAGSEL AREA-2",
+        "n_oil_flares": 45,
+        "oil_mmscfd": 7.7
+      },
+      {
+        "wk_name": "ROKAN",
+        "n_oil_flares": 23,
+        "oil_mmscfd": 6.38
+      },
+      {
+        "wk_name": "OFFSHORE NORTH WEST JAVA",
+        "n_oil_flares": 9,
+        "oil_mmscfd": 5.38
+      },
+      {
+        "wk_name": "SOUTHEAST SUMATRA",
+        "n_oil_flares": 6,
+        "oil_mmscfd": 4.02
+      }
+    ]
+  },
+  "spatial_2022_pilot_280": {
+    "n_sites": 280,
+    "total_mmscfd": 52.71,
+    "in_esdm_wk_count": 274,
+    "in_esdm_wk_pct": 97.9,
+    "unique_esdm_wks": 50,
+    "within_5km_pipe_all": 86,
+    "within_5km_pipe_all_pct": 30.7,
+    "median_dist_pipe_km": 9.86,
+    "ge05_n": 30,
+    "ge05_vol_mmscfd": 34.98,
+    "ge05_within_5km": 8,
+    "ge05_within_5km_vol_mmscfd": 12.96,
+    "ge05_gt_5km": 22,
+    "ge05_gt_5km_vol_mmscfd": 22.02,
+    "pers_ge05_n": 23,
+    "pers_ge05_within_5km": 5,
+    "pers_ge05_within_5km_vol": 9.44,
+    "pers_ge05_gt_5km": 18,
+    "pers_ge05_gt_5km_vol": 18.97,
+    "oil_wks_ge_2_mmscfd_count": 6,
+    "top_5_oil_wks": [
+      {
+        "wk_name": "JABUNG",
+        "n_oil_flares": 18,
+        "oil_mmscfd": 7.89
+      },
+      {
+        "wk_name": "SUMBAGSEL AREA-2",
+        "n_oil_flares": 45,
+        "oil_mmscfd": 7.7
+      },
+      {
+        "wk_name": "ROKAN",
+        "n_oil_flares": 23,
+        "oil_mmscfd": 6.38
+      },
+      {
+        "wk_name": "SOUTHEAST SUMATRA",
+        "n_oil_flares": 5,
+        "oil_mmscfd": 4.01
+      },
+      {
+        "wk_name": "SANGA-SANGA",
+        "n_oil_flares": 20,
+        "oil_mmscfd": 3.16
+      }
+    ]
+  },
+  "spatial_2025_forecasts": {
+    "h1": {
+      "all_2025_tier_counts": {
+        "Monitor": 264,
+        "Reliability review": 68,
+        "Gas recovery": 43,
+        "DG Migas pre-screen": 3
+      },
+      "pilot_2025_tier_counts": {
+        "Monitor": 190,
+        "Reliability review": 56,
+        "Gas recovery": 32,
+        "DG Migas pre-screen": 2
+      },
+      "all_2025_gas_recovery_total": 43,
+      "all_2025_gas_recovery_tiein_le5km": 11,
+      "all_2025_gas_recovery_onsite_gt5km": 32,
+      "all_2025_gas_recovery_tiein_pred_p50": 11.97,
+      "all_2025_gas_recovery_onsite_pred_p50": 34.36,
+      "pilot_2025_gas_recovery_total": 32,
+      "pilot_2025_gas_recovery_tiein_le5km": 10,
+      "pilot_2025_gas_recovery_onsite_gt5km": 22,
+      "pilot_2025_gas_recovery_tiein_pred_p50": 10.96,
+      "pilot_2025_gas_recovery_onsite_pred_p50": 23.51,
+      "pilot_2025_gas_recovery_in_wk": 32,
+      "pilot_2025_gas_recovery_unique_wks": 18
+    },
+    "h2": {
+      "all_2025_tier_counts": {
+        "Monitor": 266,
+        "Reliability review": 80,
+        "Gas recovery": 28,
+        "DG Migas pre-screen": 3
+      },
+      "pilot_2025_tier_counts": {
+        "Monitor": 193,
+        "Reliability review": 64,
+        "Gas recovery": 20,
+        "DG Migas pre-screen": 2
+      },
+      "all_2025_gas_recovery_total": 28,
+      "all_2025_gas_recovery_tiein_le5km": 6,
+      "all_2025_gas_recovery_onsite_gt5km": 22,
+      "all_2025_gas_recovery_tiein_pred_p50": 9.83,
+      "all_2025_gas_recovery_onsite_pred_p50": 21.17,
+      "pilot_2025_gas_recovery_total": 20,
+      "pilot_2025_gas_recovery_tiein_le5km": 5,
+      "pilot_2025_gas_recovery_onsite_gt5km": 15,
+      "pilot_2025_gas_recovery_tiein_pred_p50": 8.49,
+      "pilot_2025_gas_recovery_onsite_pred_p50": 13.96,
+      "pilot_2025_gas_recovery_in_wk": 20,
+      "pilot_2025_gas_recovery_unique_wks": 10
+    }
+  },
+  "ml_extras": {
+    "h1": {
+      "bootstrap_95ci_overall_ml_vs_3yrmean": {
+        "observed_pct_change": -16.72,
+        "ci_95_low_pct": -22.12,
+        "ci_95_high_pct": -11.58
+      },
+      "bootstrap_95ci_active_ml_vs_3yrmean": {
+        "observed_pct_change": -11.98,
+        "ci_95_low_pct": -17.63,
+        "ci_95_high_pct": -6.18
+      },
+      "sharpness_and_winkler": {
+        "ML_GlobalPooled": {
+          "mean_width_log1p": 0.205,
+          "mean_width_mmscfd": 0.3262,
+          "winkler_score_log1p": 0.4359,
+          "active_mean_width_log1p": 0.2565,
+          "active_winkler_score_log1p": 0.569
+        },
+        "Baseline_LastYear_RegimeInterval": {
+          "mean_width_log1p": 0.2297,
+          "mean_width_mmscfd": 0.3309,
+          "winkler_score_log1p": 0.5197,
+          "active_mean_width_log1p": 0.2905,
+          "active_winkler_score_log1p": 0.6453
+        },
+        "Baseline_3YrMean_GlobalInterval": {
+          "mean_width_log1p": 0.2467,
+          "mean_width_mmscfd": 0.3233,
+          "winkler_score_log1p": 0.542,
+          "active_mean_width_log1p": 0.2719,
+          "active_winkler_score_log1p": 0.665
+        }
+      },
+      "constellation_stability": {
+        "2023_2sat": {
+          "n": 374,
+          "ML": {
+            "n_eval": 374,
+            "mean_pinball_loss": 0.02634,
+            "picp_p10_p90": 0.8155,
+            "mae_log1p_mmscfd": 0.07464,
+            "mae_mmscfd": 0.1186
+          },
+          "RegimeLastYr": {
+            "n_eval": 374,
+            "mean_pinball_loss": 0.02759,
+            "picp_p10_p90": 0.8717,
+            "mae_log1p_mmscfd": 0.07558,
+            "mae_mmscfd": 0.121
+          },
+          "Mean3Yr": {
+            "n_eval": 374,
+            "mean_pinball_loss": 0.03027,
+            "picp_p10_p90": 0.893,
+            "mae_log1p_mmscfd": 0.08656,
+            "mae_mmscfd": 0.1327
+          }
+        },
+        "2024_2025_3sat_NOAA21": {
+          "n": 755,
+          "ML": {
+            "n_eval": 755,
+            "mean_pinball_loss": 0.02826,
+            "picp_p10_p90": 0.7775,
+            "mae_log1p_mmscfd": 0.08053,
+            "mae_mmscfd": 0.1344
+          },
+          "RegimeLastYr": {
+            "n_eval": 755,
+            "mean_pinball_loss": 0.0334,
+            "picp_p10_p90": 0.8901,
+            "mae_log1p_mmscfd": 0.08951,
+            "mae_mmscfd": 0.1531
+          },
+          "Mean3Yr": {
+            "n_eval": 755,
+            "mean_pinball_loss": 0.03461,
+            "picp_p10_p90": 0.8755,
+            "mae_log1p_mmscfd": 0.09265,
+            "mae_mmscfd": 0.1495
+          }
+        }
+      },
+      "positives_ge05_by_year": {
+        "2023": 41,
+        "2024": 45,
+        "2025": 44
+      },
+      "total_target_mmscfd_by_year": {
+        "2023": 80.49,
+        "2024": 83.73,
+        "2025": 75.15
+      },
+      "top20_2025_hits": 17,
+      "top20_2025_fp_count": 3,
+      "top20_2025_fp_details": [
+        {
+          "flare_id": "s_2359",
+          "origin_year": 2024,
+          "origin_mmscfd": 1.783,
+          "target_2025_mmscfd": 0.363,
+          "target_2025_n_clear": 131,
+          "prob_high_ml": 0.962,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_2409",
+          "origin_year": 2024,
+          "origin_mmscfd": 1.153,
+          "target_2025_mmscfd": 0.077,
+          "target_2025_n_clear": 151,
+          "prob_high_ml": 0.943,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_2398",
+          "origin_year": 2024,
+          "origin_mmscfd": 0.898,
+          "target_2025_mmscfd": 0.221,
+          "target_2025_n_clear": 124,
+          "prob_high_ml": 0.87,
+          "upstream_class": "oil"
+        }
+      ]
+    },
+    "h2": {
+      "bootstrap_95ci_overall_ml_vs_3yrmean": {
+        "observed_pct_change": -11.02,
+        "ci_95_low_pct": -15.4,
+        "ci_95_high_pct": -6.63
+      },
+      "bootstrap_95ci_active_ml_vs_3yrmean": {
+        "observed_pct_change": -7.15,
+        "ci_95_low_pct": -11.66,
+        "ci_95_high_pct": -2.91
+      },
+      "sharpness_and_winkler": {
+        "ML_GlobalPooled": {
+          "mean_width_log1p": 0.2695,
+          "mean_width_mmscfd": 0.3885,
+          "winkler_score_log1p": 0.5324,
+          "active_mean_width_log1p": 0.3164,
+          "active_winkler_score_log1p": 0.6766
+        },
+        "Baseline_LastYear_RegimeInterval": {
+          "mean_width_log1p": 0.2769,
+          "mean_width_mmscfd": 0.3854,
+          "winkler_score_log1p": 0.6095,
+          "active_mean_width_log1p": 0.328,
+          "active_winkler_score_log1p": 0.7537
+        },
+        "Baseline_3YrMean_GlobalInterval": {
+          "mean_width_log1p": 0.2899,
+          "mean_width_mmscfd": 0.3843,
+          "winkler_score_log1p": 0.5909,
+          "active_mean_width_log1p": 0.3183,
+          "active_winkler_score_log1p": 0.729
+        }
+      },
+      "constellation_stability": {
+        "2023_2sat": {
+          "n": 367,
+          "ML": {
+            "n_eval": 367,
+            "mean_pinball_loss": 0.03296,
+            "picp_p10_p90": 0.7984,
+            "mae_log1p_mmscfd": 0.09181,
+            "mae_mmscfd": 0.1442
+          },
+          "RegimeLastYr": {
+            "n_eval": 367,
+            "mean_pinball_loss": 0.03685,
+            "picp_p10_p90": 0.8747,
+            "mae_log1p_mmscfd": 0.10436,
+            "mae_mmscfd": 0.1621
+          },
+          "Mean3Yr": {
+            "n_eval": 367,
+            "mean_pinball_loss": 0.03589,
+            "picp_p10_p90": 0.8937,
+            "mae_log1p_mmscfd": 0.10498,
+            "mae_mmscfd": 0.1578
+          }
+        },
+        "2024_2025_3sat_NOAA21": {
+          "n": 751,
+          "ML": {
+            "n_eval": 751,
+            "mean_pinball_loss": 0.03316,
+            "picp_p10_p90": 0.8189,
+            "mae_log1p_mmscfd": 0.09223,
+            "mae_mmscfd": 0.1494
+          },
+          "RegimeLastYr": {
+            "n_eval": 751,
+            "mean_pinball_loss": 0.03817,
+            "picp_p10_p90": 0.8802,
+            "mae_log1p_mmscfd": 0.10458,
+            "mae_mmscfd": 0.1723
+          },
+          "Mean3Yr": {
+            "n_eval": 751,
+            "mean_pinball_loss": 0.03783,
+            "picp_p10_p90": 0.8895,
+            "mae_log1p_mmscfd": 0.10502,
+            "mae_mmscfd": 0.1678
+          }
+        }
+      },
+      "positives_ge05_by_year": {
+        "2023": 41,
+        "2024": 45,
+        "2025": 44
+      },
+      "total_target_mmscfd_by_year": {
+        "2023": 80.19,
+        "2024": 83.48,
+        "2025": 74.67
+      },
+      "top20_2025_hits": 12,
+      "top20_2025_fp_count": 8,
+      "top20_2025_fp_details": [
+        {
+          "flare_id": "s_2409",
+          "origin_year": 2023,
+          "origin_mmscfd": 1.655,
+          "target_2025_mmscfd": 0.077,
+          "target_2025_n_clear": 151,
+          "prob_high_ml": 0.88,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_4586",
+          "origin_year": 2023,
+          "origin_mmscfd": 1.357,
+          "target_2025_mmscfd": 0.124,
+          "target_2025_n_clear": 134,
+          "prob_high_ml": 0.875,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_2398",
+          "origin_year": 2023,
+          "origin_mmscfd": 2.217,
+          "target_2025_mmscfd": 0.221,
+          "target_2025_n_clear": 124,
+          "prob_high_ml": 0.848,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_2387",
+          "origin_year": 2023,
+          "origin_mmscfd": 3.085,
+          "target_2025_mmscfd": 0.203,
+          "target_2025_n_clear": 130,
+          "prob_high_ml": 0.843,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_2608",
+          "origin_year": 2023,
+          "origin_mmscfd": 1.756,
+          "target_2025_mmscfd": 0.44,
+          "target_2025_n_clear": 319,
+          "prob_high_ml": 0.841,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_2511",
+          "origin_year": 2023,
+          "origin_mmscfd": 3.056,
+          "target_2025_mmscfd": 0.194,
+          "target_2025_n_clear": 59,
+          "prob_high_ml": 0.807,
+          "upstream_class": "mixed-unknown"
+        },
+        {
+          "flare_id": "s_2359",
+          "origin_year": 2023,
+          "origin_mmscfd": 1.65,
+          "target_2025_mmscfd": 0.363,
+          "target_2025_n_clear": 131,
+          "prob_high_ml": 0.789,
+          "upstream_class": "oil"
+        },
+        {
+          "flare_id": "s_2535",
+          "origin_year": 2023,
+          "origin_mmscfd": 1.25,
+          "target_2025_mmscfd": 0.248,
+          "target_2025_n_clear": 345,
+          "prob_high_ml": 0.762,
+          "upstream_class": "oil"
+        }
+      ]
+    }
+  }
+}
