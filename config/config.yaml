@@ -1,0 +1,57 @@
+# FlareSight v3 Configuration
+# Aligned with IPFEST 2027 Chamber 3 (Revisi 6 — Expanding-Window Zero-Leakage Pipeline)
+
+project:
+  name: "FlareSight"
+  version: "3.0.0"
+  seed: 42
+  advisory_only: true
+
+paths:
+  raw_catalog: "data/raw/annual_flare_site_records.csv"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  models_dir: "models"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+
+experiment:
+  horizons: [1, 2]
+  holdout_years: [2023, 2024, 2025]
+  quantiles: [0.10, 0.50, 0.90]
+  top_k: [20, 40]
+  bootstrap:
+    pinball_resamples: 1000
+    prauc_resamples: 500
+
+model:
+  max_iter: 600
+  early_stopping_rounds: 40
+  min_n_estimators: 50
+  default_quantile_n_estimators: 200
+  default_clf_n_estimators: 180
+  lightgbm:
+    learning_rate: 0.04
+    num_leaves: 31
+    min_child_samples: 40
+    subsample: 0.8
+    subsample_freq: 1
+    colsample_bytree: 0.8
+    n_jobs: -1
+    verbose: -1
+  fallback_hgb:
+    quantile_max_iter: 220
+    clf_max_iter: 200
+    learning_rate: 0.05
+    max_leaf_nodes: 31
+    min_samples_leaf: 40
+
+basins:
+  Sumatra: [-6.0, 5.8, 95.0, 106.5]
+  East_Kalimantan: [-2.5, 4.5, 115.0, 119.5]
+
+triage:
+  persistent_prob_threshold: 0.50
+  high_volume_prob_threshold: 0.50
+  high_volume_mmscfd_threshold: 0.50
+  pipeline_tie_in_km: 5.0
