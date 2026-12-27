@@ -51,7 +51,7 @@ def test_cluster_bootstrap_delta_ci_reproducible() -> None:
     assert r1["observed_pct_change"] < 0
 
 
-def test_advisory_tier_guardrail_gas_never_dg_migas_prescreen() -> None:
+def test_advisory_tier_guardrail_gas_never_ditjen_migas_prescreen() -> None:
     # Gas field with high >=0.5 prob but not persistent MUST NOT be flagged for oil 2 MMSCFD pre-screen
     gas_row = pd.Series(
         {
@@ -73,7 +73,7 @@ def test_advisory_tier_guardrail_gas_never_dg_migas_prescreen() -> None:
             "pred_p50_mmscfd": 1.2,
         }
     )
-    assert assign_advisory_tier(oil_prescreen) == "DG Migas pre-screen"
+    assert assign_advisory_tier(oil_prescreen) == "Ditjen Migas pre-screen"
 
     recovery_row = pd.Series(
         {
