@@ -1,0 +1,984 @@
+{
+  "h1": {
+    "pilot_recovery_backtest": {
+      "2023": {
+        "all": {
+          "n_sites": 22,
+          "forecast_p50_mmscfd": 23.81,
+          "realized_mmscfd": 29.5,
+          "stayed_ge_05": 18,
+          "stayed_persistent": 21,
+          "share_of_cohort_sites_pct": 8.0,
+          "share_of_cohort_volume_pct": 49.2
+        },
+        "tie_in": {
+          "n_sites": 5,
+          "forecast_p50_mmscfd": 7.91,
+          "realized_mmscfd": 13.28,
+          "stayed_ge_05": 5,
+          "stayed_persistent": 5,
+          "share_of_cohort_sites_pct": 1.8,
+          "share_of_cohort_volume_pct": 22.2
+        },
+        "on_site": {
+          "n_sites": 17,
+          "forecast_p50_mmscfd": 15.9,
+          "realized_mmscfd": 16.23,
+          "stayed_ge_05": 13,
+          "stayed_persistent": 16,
+          "share_of_cohort_sites_pct": 6.2,
+          "share_of_cohort_volume_pct": 27.1
+        },
+        "audit_flags": {
+          "n_sites": 21,
+          "also_recovery": 18,
+          "stayed_ge_05": 15
+        },
+        "tier_counts": {
+          "Monitor": 180,
+          "Reliability review": 71,
+          "Gas recovery": 22,
+          "Ditjen Migas pre-screen": 3
+        }
+      },
+      "2024": {
+        "all": {
+          "n_sites": 26,
+          "forecast_p50_mmscfd": 29.7,
+          "realized_mmscfd": 29.97,
+          "stayed_ge_05": 23,
+          "stayed_persistent": 25,
+          "share_of_cohort_sites_pct": 9.3,
+          "share_of_cohort_volume_pct": 46.2
+        },
+        "tie_in": {
+          "n_sites": 8,
+          "forecast_p50_mmscfd": 12.33,
+          "realized_mmscfd": 10.65,
+          "stayed_ge_05": 7,
+          "stayed_persistent": 7,
+          "share_of_cohort_sites_pct": 2.9,
+          "share_of_cohort_volume_pct": 16.4
+        },
+        "on_site": {
+          "n_sites": 18,
+          "forecast_p50_mmscfd": 17.37,
+          "realized_mmscfd": 19.33,
+          "stayed_ge_05": 16,
+          "stayed_persistent": 18,
+          "share_of_cohort_sites_pct": 6.5,
+          "share_of_cohort_volume_pct": 29.8
+        },
+        "audit_flags": {
+          "n_sites": 22,
+          "also_recovery": 21,
+          "stayed_ge_05": 19
+        },
+        "tier_counts": {
+          "Monitor": 189,
+          "Reliability review": 63,
+          "Gas recovery": 26,
+          "Ditjen Migas pre-screen": 1
+        }
+      },
+      "2025": {
+        "all": {
+          "n_sites": 32,
+          "forecast_p50_mmscfd": 34.47,
+          "realized_mmscfd": 27.02,
+          "stayed_ge_05": 20,
+          "stayed_persistent": 28,
+          "share_of_cohort_sites_pct": 11.4,
+          "share_of_cohort_volume_pct": 47.2
+        },
+        "tie_in": {
+          "n_sites": 10,
+          "forecast_p50_mmscfd": 10.96,
+          "realized_mmscfd": 5.59,
+          "stayed_ge_05": 5,
+          "stayed_persistent": 9,
+          "share_of_cohort_sites_pct": 3.6,
+          "share_of_cohort_volume_pct": 9.7
+        },
+        "on_site": {
+          "n_sites": 22,
+          "forecast_p50_mmscfd": 23.51,
+          "realized_mmscfd": 21.43,
+          "stayed_ge_05": 15,
+          "stayed_persistent": 19,
+          "share_of_cohort_sites_pct": 7.9,
+          "share_of_cohort_volume_pct": 37.4
+        },
+        "audit_flags": {
+          "n_sites": 25,
+          "also_recovery": 23,
+          "stayed_ge_05": 19
+        },
+        "tier_counts": {
+          "Monitor": 190,
+          "Reliability review": 56,
+          "Gas recovery": 32,
+          "Ditjen Migas pre-screen": 2
+        }
+      },
+      "pooled": {
+        "all": {
+          "n_sites": 80,
+          "forecast_p50_mmscfd": 87.98,
+          "realized_mmscfd": 86.5,
+          "stayed_ge_05": 61,
+          "stayed_persistent": 74,
+          "share_of_cohort_sites_pct": 9.6,
+          "share_of_cohort_volume_pct": 47.5
+        },
+        "tie_in": {
+          "n_sites": 23,
+          "forecast_p50_mmscfd": 31.2,
+          "realized_mmscfd": 29.51,
+          "stayed_ge_05": 17,
+          "stayed_persistent": 21,
+          "share_of_cohort_sites_pct": 2.8,
+          "share_of_cohort_volume_pct": 16.2
+        },
+        "on_site": {
+          "n_sites": 57,
+          "forecast_p50_mmscfd": 56.78,
+          "realized_mmscfd": 56.99,
+          "stayed_ge_05": 44,
+          "stayed_persistent": 53,
+          "share_of_cohort_sites_pct": 6.8,
+          "share_of_cohort_volume_pct": 31.3
+        },
+        "audit_flags": {
+          "n_sites": 68,
+          "also_recovery": 62,
+          "stayed_ge_05": 53
+        },
+        "tier_counts": {
+          "Monitor": 559,
+          "Reliability review": 190,
+          "Gas recovery": 80,
+          "Ditjen Migas pre-screen": 6
+        }
+      }
+    },
+    "national_recovery_backtest": {
+      "2023": {
+        "all": {
+          "n_sites": 33,
+          "forecast_p50_mmscfd": 35.31,
+          "realized_mmscfd": 42.8,
+          "stayed_ge_05": 26,
+          "stayed_persistent": 31,
+          "share_of_cohort_sites_pct": 8.8,
+          "share_of_cohort_volume_pct": 53.2
+        },
+        "tie_in": {
+          "n_sites": 7,
+          "forecast_p50_mmscfd": 9.88,
+          "realized_mmscfd": 16.06,
+          "stayed_ge_05": 7,
+          "stayed_persistent": 7,
+          "share_of_cohort_sites_pct": 1.9,
+          "share_of_cohort_volume_pct": 19.9
+        },
+        "on_site": {
+          "n_sites": 26,
+          "forecast_p50_mmscfd": 25.43,
+          "realized_mmscfd": 26.75,
+          "stayed_ge_05": 19,
+          "stayed_persistent": 24,
+          "share_of_cohort_sites_pct": 7.0,
+          "share_of_cohort_volume_pct": 33.2
+        },
+        "audit_flags": {
+          "n_sites": 29,
+          "also_recovery": 26,
+          "stayed_ge_05": 21
+        },
+        "tier_counts": {
+          "Monitor": 253,
+          "Reliability review": 85,
+          "Gas recovery": 33,
+          "Ditjen Migas pre-screen": 3
+        }
+      },
+      "2024": {
+        "all": {
+          "n_sites": 36,
+          "forecast_p50_mmscfd": 41.01,
+          "realized_mmscfd": 42.17,
+          "stayed_ge_05": 31,
+          "stayed_persistent": 34,
+          "share_of_cohort_sites_pct": 9.5,
+          "share_of_cohort_volume_pct": 50.4
+        },
+        "tie_in": {
+          "n_sites": 10,
+          "forecast_p50_mmscfd": 14.48,
+          "realized_mmscfd": 12.68,
+          "stayed_ge_05": 9,
+          "stayed_persistent": 8,
+          "share_of_cohort_sites_pct": 2.7,
+          "share_of_cohort_volume_pct": 15.1
+        },
+        "on_site": {
+          "n_sites": 26,
+          "forecast_p50_mmscfd": 26.53,
+          "realized_mmscfd": 29.49,
+          "stayed_ge_05": 22,
+          "stayed_persistent": 26,
+          "share_of_cohort_sites_pct": 6.9,
+          "share_of_cohort_volume_pct": 35.2
+        },
+        "audit_flags": {
+          "n_sites": 30,
+          "also_recovery": 29,
+          "stayed_ge_05": 25
+        },
+        "tier_counts": {
+          "Monitor": 261,
+          "Reliability review": 79,
+          "Gas recovery": 36,
+          "Ditjen Migas pre-screen": 1
+        }
+      },
+      "2025": {
+        "all": {
+          "n_sites": 43,
+          "forecast_p50_mmscfd": 46.33,
+          "realized_mmscfd": 39.23,
+          "stayed_ge_05": 29,
+          "stayed_persistent": 38,
+          "share_of_cohort_sites_pct": 11.4,
+          "share_of_cohort_volume_pct": 52.2
+        },
+        "tie_in": {
+          "n_sites": 11,
+          "forecast_p50_mmscfd": 11.97,
+          "realized_mmscfd": 6.03,
+          "stayed_ge_05": 5,
+          "stayed_persistent": 10,
+          "share_of_cohort_sites_pct": 2.9,
+          "share_of_cohort_volume_pct": 8.0
+        },
+        "on_site": {
+          "n_sites": 32,
+          "forecast_p50_mmscfd": 34.36,
+          "realized_mmscfd": 33.21,
+          "stayed_ge_05": 24,
+          "stayed_persistent": 28,
+          "share_of_cohort_sites_pct": 8.5,
+          "share_of_cohort_volume_pct": 44.2
+        },
+        "audit_flags": {
+          "n_sites": 34,
+          "also_recovery": 31,
+          "stayed_ge_05": 25
+        },
+        "tier_counts": {
+          "Monitor": 264,
+          "Reliability review": 68,
+          "Gas recovery": 43,
+          "Ditjen Migas pre-screen": 3
+        }
+      },
+      "pooled": {
+        "all": {
+          "n_sites": 112,
+          "forecast_p50_mmscfd": 122.65,
+          "realized_mmscfd": 124.21,
+          "stayed_ge_05": 86,
+          "stayed_persistent": 103,
+          "share_of_cohort_sites_pct": 9.9,
+          "share_of_cohort_volume_pct": 51.9
+        },
+        "tie_in": {
+          "n_sites": 28,
+          "forecast_p50_mmscfd": 36.34,
+          "realized_mmscfd": 34.76,
+          "stayed_ge_05": 21,
+          "stayed_persistent": 25,
+          "share_of_cohort_sites_pct": 2.5,
+          "share_of_cohort_volume_pct": 14.5
+        },
+        "on_site": {
+          "n_sites": 84,
+          "forecast_p50_mmscfd": 86.31,
+          "realized_mmscfd": 89.45,
+          "stayed_ge_05": 65,
+          "stayed_persistent": 78,
+          "share_of_cohort_sites_pct": 7.4,
+          "share_of_cohort_volume_pct": 37.4
+        },
+        "audit_flags": {
+          "n_sites": 93,
+          "also_recovery": 86,
+          "stayed_ge_05": 71
+        },
+        "tier_counts": {
+          "Monitor": 778,
+          "Reliability review": 232,
+          "Gas recovery": 112,
+          "Ditjen Migas pre-screen": 7
+        }
+      }
+    },
+    "pilot_last_year_rule": {
+      "2023": {
+        "n_sites": 23,
+        "forecast_p50_mmscfd": 28.41,
+        "realized_mmscfd": 29.6,
+        "stayed_ge_05": 17,
+        "stayed_persistent": 21,
+        "share_of_cohort_sites_pct": 8.3,
+        "share_of_cohort_volume_pct": 49.4
+      },
+      "2024": {
+        "n_sites": 26,
+        "forecast_p50_mmscfd": 34.67,
+        "realized_mmscfd": 28.95,
+        "stayed_ge_05": 22,
+        "stayed_persistent": 23,
+        "share_of_cohort_sites_pct": 9.3,
+        "share_of_cohort_volume_pct": 44.6
+      },
+      "2025": {
+        "n_sites": 29,
+        "forecast_p50_mmscfd": 35.86,
+        "realized_mmscfd": 24.99,
+        "stayed_ge_05": 20,
+        "stayed_persistent": 27,
+        "share_of_cohort_sites_pct": 10.4,
+        "share_of_cohort_volume_pct": 43.6
+      },
+      "pooled": {
+        "n_sites": 78,
+        "forecast_p50_mmscfd": 98.94,
+        "realized_mmscfd": 83.53,
+        "stayed_ge_05": 59,
+        "stayed_persistent": 71,
+        "share_of_cohort_sites_pct": 9.3,
+        "share_of_cohort_volume_pct": 45.9
+      }
+    },
+    "pilot_equal_length": {
+      "recovery_tier": {
+        "n_sites": 80,
+        "forecast_p50_mmscfd": 87.98,
+        "realized_mmscfd": 86.5,
+        "stayed_ge_05": 61,
+        "stayed_persistent": 74,
+        "share_of_cohort_sites_pct": 9.6,
+        "share_of_cohort_volume_pct": 47.5
+      },
+      "last_year_same_length": {
+        "n_sites": 77,
+        "forecast_p50_mmscfd": 98.43,
+        "realized_mmscfd": 83.14,
+        "stayed_ge_05": 59,
+        "stayed_persistent": 70,
+        "share_of_cohort_sites_pct": 9.2,
+        "share_of_cohort_volume_pct": 45.6
+      },
+      "realized_gap_mmscfd": {
+        "observed": 3.35,
+        "ci_95_low": -1.15,
+        "ci_95_high": 9.31
+      }
+    },
+    "volume_capture_diff": {
+      "top_20_p50_vs_last_year": {
+        "observed_diff_pp": 3.16,
+        "ci_95_low_pp": -1.36,
+        "ci_95_high_pp": 3.74
+      },
+      "top_40_p50_vs_last_year": {
+        "observed_diff_pp": -0.9,
+        "ci_95_low_pp": -3.25,
+        "ci_95_high_pp": 1.88
+      }
+    },
+    "pilot_threshold_sensitivity": [
+      {
+        "p50_threshold_mmscfd": 0.3,
+        "tie_in_km": 3.0,
+        "n_shortlisted": 126,
+        "n_tie_in": 33,
+        "forecast_p50_mmscfd": 106.14,
+        "realized_mmscfd": 107.66,
+        "realized_tie_in_mmscfd": 34.57
+      },
+      {
+        "p50_threshold_mmscfd": 0.3,
+        "tie_in_km": 5.0,
+        "n_shortlisted": 126,
+        "n_tie_in": 37,
+        "forecast_p50_mmscfd": 106.14,
+        "realized_mmscfd": 107.66,
+        "realized_tie_in_mmscfd": 38.03
+      },
+      {
+        "p50_threshold_mmscfd": 0.3,
+        "tie_in_km": 10.0,
+        "n_shortlisted": 126,
+        "n_tie_in": 63,
+        "forecast_p50_mmscfd": 106.14,
+        "realized_mmscfd": 107.66,
+        "realized_tie_in_mmscfd": 56.15
+      },
+      {
+        "p50_threshold_mmscfd": 0.5,
+        "tie_in_km": 3.0,
+        "n_shortlisted": 80,
+        "n_tie_in": 21,
+        "forecast_p50_mmscfd": 87.98,
+        "realized_mmscfd": 86.5,
+        "realized_tie_in_mmscfd": 27.72
+      },
+      {
+        "p50_threshold_mmscfd": 0.5,
+        "tie_in_km": 5.0,
+        "n_shortlisted": 80,
+        "n_tie_in": 23,
+        "forecast_p50_mmscfd": 87.98,
+        "realized_mmscfd": 86.5,
+        "realized_tie_in_mmscfd": 29.51
+      },
+      {
+        "p50_threshold_mmscfd": 0.5,
+        "tie_in_km": 10.0,
+        "n_shortlisted": 80,
+        "n_tie_in": 39,
+        "forecast_p50_mmscfd": 87.98,
+        "realized_mmscfd": 86.5,
+        "realized_tie_in_mmscfd": 43.96
+      },
+      {
+        "p50_threshold_mmscfd": 1.0,
+        "tie_in_km": 3.0,
+        "n_shortlisted": 33,
+        "n_tie_in": 9,
+        "forecast_p50_mmscfd": 55.45,
+        "realized_mmscfd": 46.39,
+        "realized_tie_in_mmscfd": 17.1
+      },
+      {
+        "p50_threshold_mmscfd": 1.0,
+        "tie_in_km": 5.0,
+        "n_shortlisted": 33,
+        "n_tie_in": 9,
+        "forecast_p50_mmscfd": 55.45,
+        "realized_mmscfd": 46.39,
+        "realized_tie_in_mmscfd": 17.1
+      },
+      {
+        "p50_threshold_mmscfd": 1.0,
+        "tie_in_km": 10.0,
+        "n_shortlisted": 33,
+        "n_tie_in": 17,
+        "forecast_p50_mmscfd": 55.45,
+        "realized_mmscfd": 46.39,
+        "realized_tie_in_mmscfd": 24.55
+      }
+    ]
+  },
+  "h2": {
+    "pilot_recovery_backtest": {
+      "2023": {
+        "all": {
+          "n_sites": 20,
+          "forecast_p50_mmscfd": 18.4,
+          "realized_mmscfd": 23.53,
+          "stayed_ge_05": 15,
+          "stayed_persistent": 20,
+          "share_of_cohort_sites_pct": 7.4,
+          "share_of_cohort_volume_pct": 39.5
+        },
+        "tie_in": {
+          "n_sites": 3,
+          "forecast_p50_mmscfd": 3.3,
+          "realized_mmscfd": 7.98,
+          "stayed_ge_05": 3,
+          "stayed_persistent": 3,
+          "share_of_cohort_sites_pct": 1.1,
+          "share_of_cohort_volume_pct": 13.4
+        },
+        "on_site": {
+          "n_sites": 17,
+          "forecast_p50_mmscfd": 15.09,
+          "realized_mmscfd": 15.55,
+          "stayed_ge_05": 12,
+          "stayed_persistent": 17,
+          "share_of_cohort_sites_pct": 6.2,
+          "share_of_cohort_volume_pct": 26.1
+        },
+        "audit_flags": {
+          "n_sites": 14,
+          "also_recovery": 12,
+          "stayed_ge_05": 13
+        },
+        "tier_counts": {
+          "Monitor": 178,
+          "Reliability review": 72,
+          "Gas recovery": 20,
+          "Ditjen Migas pre-screen": 2
+        }
+      },
+      "2024": {
+        "all": {
+          "n_sites": 19,
+          "forecast_p50_mmscfd": 18.12,
+          "realized_mmscfd": 23.74,
+          "stayed_ge_05": 17,
+          "stayed_persistent": 18,
+          "share_of_cohort_sites_pct": 6.9,
+          "share_of_cohort_volume_pct": 36.7
+        },
+        "tie_in": {
+          "n_sites": 5,
+          "forecast_p50_mmscfd": 5.78,
+          "realized_mmscfd": 8.74,
+          "stayed_ge_05": 5,
+          "stayed_persistent": 5,
+          "share_of_cohort_sites_pct": 1.8,
+          "share_of_cohort_volume_pct": 13.5
+        },
+        "on_site": {
+          "n_sites": 14,
+          "forecast_p50_mmscfd": 12.34,
+          "realized_mmscfd": 15.0,
+          "stayed_ge_05": 12,
+          "stayed_persistent": 13,
+          "share_of_cohort_sites_pct": 5.1,
+          "share_of_cohort_volume_pct": 23.2
+        },
+        "audit_flags": {
+          "n_sites": 18,
+          "also_recovery": 15,
+          "stayed_ge_05": 15
+        },
+        "tier_counts": {
+          "Monitor": 183,
+          "Reliability review": 71,
+          "Gas recovery": 19,
+          "Ditjen Migas pre-screen": 3
+        }
+      },
+      "2025": {
+        "all": {
+          "n_sites": 20,
+          "forecast_p50_mmscfd": 22.45,
+          "realized_mmscfd": 19.16,
+          "stayed_ge_05": 14,
+          "stayed_persistent": 19,
+          "share_of_cohort_sites_pct": 7.2,
+          "share_of_cohort_volume_pct": 33.7
+        },
+        "tie_in": {
+          "n_sites": 5,
+          "forecast_p50_mmscfd": 8.49,
+          "realized_mmscfd": 2.82,
+          "stayed_ge_05": 2,
+          "stayed_persistent": 5,
+          "share_of_cohort_sites_pct": 1.8,
+          "share_of_cohort_volume_pct": 5.0
+        },
+        "on_site": {
+          "n_sites": 15,
+          "forecast_p50_mmscfd": 13.96,
+          "realized_mmscfd": 16.34,
+          "stayed_ge_05": 12,
+          "stayed_persistent": 14,
+          "share_of_cohort_sites_pct": 5.4,
+          "share_of_cohort_volume_pct": 28.8
+        },
+        "audit_flags": {
+          "n_sites": 18,
+          "also_recovery": 16,
+          "stayed_ge_05": 12
+        },
+        "tier_counts": {
+          "Monitor": 193,
+          "Reliability review": 64,
+          "Gas recovery": 20,
+          "Ditjen Migas pre-screen": 2
+        }
+      },
+      "pooled": {
+        "all": {
+          "n_sites": 59,
+          "forecast_p50_mmscfd": 58.96,
+          "realized_mmscfd": 66.42,
+          "stayed_ge_05": 46,
+          "stayed_persistent": 57,
+          "share_of_cohort_sites_pct": 7.1,
+          "share_of_cohort_volume_pct": 36.7
+        },
+        "tie_in": {
+          "n_sites": 13,
+          "forecast_p50_mmscfd": 17.57,
+          "realized_mmscfd": 19.53,
+          "stayed_ge_05": 10,
+          "stayed_persistent": 13,
+          "share_of_cohort_sites_pct": 1.6,
+          "share_of_cohort_volume_pct": 10.8
+        },
+        "on_site": {
+          "n_sites": 46,
+          "forecast_p50_mmscfd": 41.39,
+          "realized_mmscfd": 46.89,
+          "stayed_ge_05": 36,
+          "stayed_persistent": 44,
+          "share_of_cohort_sites_pct": 5.6,
+          "share_of_cohort_volume_pct": 25.9
+        },
+        "audit_flags": {
+          "n_sites": 50,
+          "also_recovery": 43,
+          "stayed_ge_05": 40
+        },
+        "tier_counts": {
+          "Monitor": 554,
+          "Reliability review": 207,
+          "Gas recovery": 59,
+          "Ditjen Migas pre-screen": 7
+        }
+      }
+    },
+    "national_recovery_backtest": {
+      "2023": {
+        "all": {
+          "n_sites": 27,
+          "forecast_p50_mmscfd": 24.9,
+          "realized_mmscfd": 31.91,
+          "stayed_ge_05": 22,
+          "stayed_persistent": 27,
+          "share_of_cohort_sites_pct": 7.4,
+          "share_of_cohort_volume_pct": 39.8
+        },
+        "tie_in": {
+          "n_sites": 4,
+          "forecast_p50_mmscfd": 4.16,
+          "realized_mmscfd": 9.73,
+          "stayed_ge_05": 4,
+          "stayed_persistent": 4,
+          "share_of_cohort_sites_pct": 1.1,
+          "share_of_cohort_volume_pct": 12.1
+        },
+        "on_site": {
+          "n_sites": 23,
+          "forecast_p50_mmscfd": 20.75,
+          "realized_mmscfd": 22.18,
+          "stayed_ge_05": 18,
+          "stayed_persistent": 23,
+          "share_of_cohort_sites_pct": 6.3,
+          "share_of_cohort_volume_pct": 27.7
+        },
+        "audit_flags": {
+          "n_sites": 19,
+          "also_recovery": 17,
+          "stayed_ge_05": 18
+        },
+        "tier_counts": {
+          "Monitor": 246,
+          "Reliability review": 92,
+          "Gas recovery": 27,
+          "Ditjen Migas pre-screen": 2
+        }
+      },
+      "2024": {
+        "all": {
+          "n_sites": 27,
+          "forecast_p50_mmscfd": 25.23,
+          "realized_mmscfd": 34.62,
+          "stayed_ge_05": 24,
+          "stayed_persistent": 26,
+          "share_of_cohort_sites_pct": 7.2,
+          "share_of_cohort_volume_pct": 41.5
+        },
+        "tie_in": {
+          "n_sites": 6,
+          "forecast_p50_mmscfd": 6.44,
+          "realized_mmscfd": 9.84,
+          "stayed_ge_05": 6,
+          "stayed_persistent": 6,
+          "share_of_cohort_sites_pct": 1.6,
+          "share_of_cohort_volume_pct": 11.8
+        },
+        "on_site": {
+          "n_sites": 21,
+          "forecast_p50_mmscfd": 18.79,
+          "realized_mmscfd": 24.79,
+          "stayed_ge_05": 18,
+          "stayed_persistent": 20,
+          "share_of_cohort_sites_pct": 5.6,
+          "share_of_cohort_volume_pct": 29.7
+        },
+        "audit_flags": {
+          "n_sites": 25,
+          "also_recovery": 21,
+          "stayed_ge_05": 21
+        },
+        "tier_counts": {
+          "Monitor": 258,
+          "Reliability review": 85,
+          "Gas recovery": 27,
+          "Ditjen Migas pre-screen": 4
+        }
+      },
+      "2025": {
+        "all": {
+          "n_sites": 28,
+          "forecast_p50_mmscfd": 31.0,
+          "realized_mmscfd": 27.58,
+          "stayed_ge_05": 20,
+          "stayed_persistent": 26,
+          "share_of_cohort_sites_pct": 7.4,
+          "share_of_cohort_volume_pct": 36.9
+        },
+        "tie_in": {
+          "n_sites": 6,
+          "forecast_p50_mmscfd": 9.83,
+          "realized_mmscfd": 3.26,
+          "stayed_ge_05": 2,
+          "stayed_persistent": 6,
+          "share_of_cohort_sites_pct": 1.6,
+          "share_of_cohort_volume_pct": 4.4
+        },
+        "on_site": {
+          "n_sites": 22,
+          "forecast_p50_mmscfd": 21.17,
+          "realized_mmscfd": 24.32,
+          "stayed_ge_05": 18,
+          "stayed_persistent": 20,
+          "share_of_cohort_sites_pct": 5.8,
+          "share_of_cohort_volume_pct": 32.6
+        },
+        "audit_flags": {
+          "n_sites": 25,
+          "also_recovery": 22,
+          "stayed_ge_05": 17
+        },
+        "tier_counts": {
+          "Monitor": 266,
+          "Reliability review": 80,
+          "Gas recovery": 28,
+          "Ditjen Migas pre-screen": 3
+        }
+      },
+      "pooled": {
+        "all": {
+          "n_sites": 82,
+          "forecast_p50_mmscfd": 81.13,
+          "realized_mmscfd": 94.12,
+          "stayed_ge_05": 66,
+          "stayed_persistent": 79,
+          "share_of_cohort_sites_pct": 7.3,
+          "share_of_cohort_volume_pct": 39.5
+        },
+        "tie_in": {
+          "n_sites": 16,
+          "forecast_p50_mmscfd": 20.42,
+          "realized_mmscfd": 22.83,
+          "stayed_ge_05": 12,
+          "stayed_persistent": 16,
+          "share_of_cohort_sites_pct": 1.4,
+          "share_of_cohort_volume_pct": 9.6
+        },
+        "on_site": {
+          "n_sites": 66,
+          "forecast_p50_mmscfd": 60.71,
+          "realized_mmscfd": 71.29,
+          "stayed_ge_05": 54,
+          "stayed_persistent": 63,
+          "share_of_cohort_sites_pct": 5.9,
+          "share_of_cohort_volume_pct": 29.9
+        },
+        "audit_flags": {
+          "n_sites": 69,
+          "also_recovery": 60,
+          "stayed_ge_05": 56
+        },
+        "tier_counts": {
+          "Monitor": 770,
+          "Reliability review": 257,
+          "Gas recovery": 82,
+          "Ditjen Migas pre-screen": 9
+        }
+      }
+    },
+    "pilot_last_year_rule": {
+      "2023": {
+        "n_sites": 26,
+        "forecast_p50_mmscfd": 30.54,
+        "realized_mmscfd": 29.82,
+        "stayed_ge_05": 18,
+        "stayed_persistent": 24,
+        "share_of_cohort_sites_pct": 9.6,
+        "share_of_cohort_volume_pct": 50.0
+      },
+      "2024": {
+        "n_sites": 23,
+        "forecast_p50_mmscfd": 28.41,
+        "realized_mmscfd": 25.16,
+        "stayed_ge_05": 19,
+        "stayed_persistent": 21,
+        "share_of_cohort_sites_pct": 8.3,
+        "share_of_cohort_volume_pct": 38.9
+      },
+      "2025": {
+        "n_sites": 26,
+        "forecast_p50_mmscfd": 34.67,
+        "realized_mmscfd": 20.69,
+        "stayed_ge_05": 16,
+        "stayed_persistent": 22,
+        "share_of_cohort_sites_pct": 9.3,
+        "share_of_cohort_volume_pct": 36.4
+      },
+      "pooled": {
+        "n_sites": 75,
+        "forecast_p50_mmscfd": 93.62,
+        "realized_mmscfd": 75.67,
+        "stayed_ge_05": 53,
+        "stayed_persistent": 67,
+        "share_of_cohort_sites_pct": 9.1,
+        "share_of_cohort_volume_pct": 41.8
+      }
+    },
+    "pilot_equal_length": {
+      "recovery_tier": {
+        "n_sites": 59,
+        "forecast_p50_mmscfd": 58.96,
+        "realized_mmscfd": 66.42,
+        "stayed_ge_05": 46,
+        "stayed_persistent": 57,
+        "share_of_cohort_sites_pct": 7.1,
+        "share_of_cohort_volume_pct": 36.7
+      },
+      "last_year_same_length": {
+        "n_sites": 59,
+        "forecast_p50_mmscfd": 84.12,
+        "realized_mmscfd": 63.47,
+        "stayed_ge_05": 46,
+        "stayed_persistent": 55,
+        "share_of_cohort_sites_pct": 7.1,
+        "share_of_cohort_volume_pct": 35.0
+      },
+      "realized_gap_mmscfd": {
+        "observed": 2.96,
+        "ci_95_low": -5.74,
+        "ci_95_high": 12.6
+      }
+    },
+    "volume_capture_diff": {
+      "top_20_p50_vs_last_year": {
+        "observed_diff_pp": 3.11,
+        "ci_95_low_pp": -0.85,
+        "ci_95_high_pp": 5.92
+      },
+      "top_40_p50_vs_last_year": {
+        "observed_diff_pp": 3.13,
+        "ci_95_low_pp": -0.02,
+        "ci_95_high_pp": 5.86
+      }
+    },
+    "pilot_threshold_sensitivity": [
+      {
+        "p50_threshold_mmscfd": 0.3,
+        "tie_in_km": 3.0,
+        "n_shortlisted": 92,
+        "n_tie_in": 26,
+        "forecast_p50_mmscfd": 72.0,
+        "realized_mmscfd": 86.27,
+        "realized_tie_in_mmscfd": 29.64
+      },
+      {
+        "p50_threshold_mmscfd": 0.3,
+        "tie_in_km": 5.0,
+        "n_shortlisted": 92,
+        "n_tie_in": 26,
+        "forecast_p50_mmscfd": 72.0,
+        "realized_mmscfd": 86.27,
+        "realized_tie_in_mmscfd": 29.64
+      },
+      {
+        "p50_threshold_mmscfd": 0.3,
+        "tie_in_km": 10.0,
+        "n_shortlisted": 92,
+        "n_tie_in": 41,
+        "forecast_p50_mmscfd": 72.0,
+        "realized_mmscfd": 86.27,
+        "realized_tie_in_mmscfd": 39.09
+      },
+      {
+        "p50_threshold_mmscfd": 0.5,
+        "tie_in_km": 3.0,
+        "n_shortlisted": 59,
+        "n_tie_in": 13,
+        "forecast_p50_mmscfd": 58.96,
+        "realized_mmscfd": 66.42,
+        "realized_tie_in_mmscfd": 19.53
+      },
+      {
+        "p50_threshold_mmscfd": 0.5,
+        "tie_in_km": 5.0,
+        "n_shortlisted": 59,
+        "n_tie_in": 13,
+        "forecast_p50_mmscfd": 58.96,
+        "realized_mmscfd": 66.42,
+        "realized_tie_in_mmscfd": 19.53
+      },
+      {
+        "p50_threshold_mmscfd": 0.5,
+        "tie_in_km": 10.0,
+        "n_shortlisted": 59,
+        "n_tie_in": 23,
+        "forecast_p50_mmscfd": 58.96,
+        "realized_mmscfd": 66.42,
+        "realized_tie_in_mmscfd": 26.73
+      },
+      {
+        "p50_threshold_mmscfd": 1.0,
+        "tie_in_km": 3.0,
+        "n_shortlisted": 22,
+        "n_tie_in": 8,
+        "forecast_p50_mmscfd": 34.59,
+        "realized_mmscfd": 28.44,
+        "realized_tie_in_mmscfd": 11.74
+      },
+      {
+        "p50_threshold_mmscfd": 1.0,
+        "tie_in_km": 5.0,
+        "n_shortlisted": 22,
+        "n_tie_in": 8,
+        "forecast_p50_mmscfd": 34.59,
+        "realized_mmscfd": 28.44,
+        "realized_tie_in_mmscfd": 11.74
+      },
+      {
+        "p50_threshold_mmscfd": 1.0,
+        "tie_in_km": 10.0,
+        "n_shortlisted": 22,
+        "n_tie_in": 12,
+        "forecast_p50_mmscfd": 34.59,
+        "realized_mmscfd": 28.44,
+        "realized_tie_in_mmscfd": 14.75
+      }
+    ]
+  },
+  "simple_payback_years_at_zone4_capex": {
+    "zone4_contract_low": {
+      "0.5": 4.6,
+      "0.75": 3.1,
+      "1.0": 2.3,
+      "1.5": 1.5
+    },
+    "hgbt_feedstock_2025": {
+      "0.5": 4.0,
+      "0.75": 2.7,
+      "1.0": 2.0,
+      "1.5": 1.3
+    }
+  }
+}

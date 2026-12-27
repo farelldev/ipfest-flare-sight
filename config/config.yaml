@@ -1,5 +1,5 @@
 # FlareSight v3 Configuration
-# Aligned with IPFEST 2027 Chamber 3 (Revisi 6 — Expanding-Window Zero-Leakage Pipeline)
+# Aligned with IPFEST 2027 Chamber 3 (Revisi 9-1 — Expanding-Window Zero-Leakage Pipeline)
 
 project:
   name: "FlareSight"

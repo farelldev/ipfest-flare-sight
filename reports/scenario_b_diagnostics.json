@@ -147,13 +147,13 @@
         "Monitor": 264,
         "Reliability review": 68,
         "Gas recovery": 43,
-        "DG Migas pre-screen": 3
+        "Ditjen Migas pre-screen": 3
       },
       "pilot_2025_tier_counts": {
         "Monitor": 190,
         "Reliability review": 56,
         "Gas recovery": 32,
-        "DG Migas pre-screen": 2
+        "Ditjen Migas pre-screen": 2
       },
       "all_2025_gas_recovery_total": 43,
       "all_2025_gas_recovery_tiein_le5km": 11,
@@ -173,13 +173,13 @@
         "Monitor": 266,
         "Reliability review": 80,
         "Gas recovery": 28,
-        "DG Migas pre-screen": 3
+        "Ditjen Migas pre-screen": 3
       },
       "pilot_2025_tier_counts": {
         "Monitor": 193,
         "Reliability review": 64,
         "Gas recovery": 20,
-        "DG Migas pre-screen": 2
+        "Ditjen Migas pre-screen": 2
       },
       "all_2025_gas_recovery_total": 28,
       "all_2025_gas_recovery_tiein_le5km": 6,

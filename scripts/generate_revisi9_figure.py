@@ -18,6 +18,7 @@ from matplotlib.patches import Polygon as MplPolygon
 from shapely.geometry import shape
 
 from flaresight.evaluation.triage import assign_advisory_tier
+from flaresight.spatial.esdm import download_esdm_layers
 
 
 def _geom_to_patches(geom):
@@ -46,7 +47,8 @@ def main() -> None:
     out_path = reports_dir / "figures" / "flaresight_revisi9_pilot_and_calibration.png"
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Load cached ESDM One Map GeoJSON layers
+    # Load ESDM One Map GeoJSON layers (downloaded once, then cached in data/external)
+    download_esdm_layers(ext_dir, force=False)
     wk_data = json.loads((ext_dir / "esdm_wk_migas_konvensional.geojson").read_text(encoding="utf-8"))
     pipe_lines = []
     for pf in [
@@ -91,7 +93,7 @@ def main() -> None:
         }
     )
     fig, (ax_map, ax_cal) = plt.subplots(
-        1, 2, figsize=(11.8, 4.7), gridspec_kw={"width_ratios": [1.35, 1.05]}
+        1, 2, figsize=(11.8, 5.6), gridspec_kw={"width_ratios": [1.35, 1.05]}
     )
 
     # --- PANEL A: Spatial Pilot Map (Sumatra-Natuna + East Kalimantan) ---
@@ -170,12 +172,29 @@ def main() -> None:
         zorder=5,
     )
 
+    # Flares in one working area can sit within a few km and overlap, so label each cluster.
+    for wk_name, grp in rec_tiein.groupby("wk_name"):
+        count = f" (×{len(grp)})" if len(grp) > 1 else ""
+        ax_map.annotate(
+            f"{str(wk_name).title()}{count}",
+            (grp["lon"].mean(), grp["lat"].mean()),
+            xytext=(9, 7),
+            textcoords="offset points",
+            fontsize=6.8,
+            fontweight="bold",
+            color="#9A3412",
+            bbox=dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none", alpha=0.8),
+            zorder=7,
+        )
+
     wk_proxy = mpatches.Patch(facecolor="#E2E8F0", edgecolor="#94A3B8", label="ESDM Working Areas (97.9% pilot mapped)")
     pipe_proxy = plt.Line2D([0], [0], color="#0D9488", lw=1.4, label="ESDM Gas Pipelines (470 segments)")
     handles, _ = ax_map.get_legend_handles_labels()
     ax_map.legend(
         handles=[wk_proxy, pipe_proxy] + handles,
-        loc="lower left",
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.13),
+        ncol=2,
         fontsize=7.3,
         frameon=True,
         facecolor="white",
